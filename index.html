@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0908">
-  <meta name="description" content="VŸNTRA — Motion Experience. Ultimate Electronic Press Kit 8.3 com presskit público e painel administrativo local.">
-  <meta property="og:title" content="VŸNTRA — Motion Experience | Ultimate Presskit 8.3">
-  <meta property="og:description" content="Melodic Techno, House, Afro House e Tech House. Booking, música e materiais oficiais.">
+  <meta name="description" content="VŸNTRA — Motion Experience. Painel administrativo com 1.000 efeitos visuais, incluindo 50 efeitos de fogo, e gerenciamento independente de logos.">
+  <meta property="og:title" content="VŸNTRA — Inferno Logo Studio | Presskit 19.0">
+  <meta property="og:description" content="Presskit oficial VŸNTRA: 1.000 efeitos visuais, 50 efeitos de fogo e gerenciador de logos principal e BIO.">
   <meta property="og:type" content="website">
-  <title>VŸNTRA MUSIC — ULTIMATE PRESSKIT 8.3</title>
+  <title>VŸNTRA MUSIC — PRESSKIT 20.0 · WIDE LAYOUT</title>
 
 
   <style>
@@ -1470,6 +1470,220 @@ html.vn-tab-hidden .vn-premium-wave i{animation-play-state:paused}
  .vn-premium-spotlight{display:none!important}
 }
 </style>
+
+<style id="vyntra-interactive-particles-style">
+  .hero-logo-wrap { isolation:isolate; position:relative; overflow:visible; }
+  .hero-logo-wrap .vyntra-particle-canvas { position:absolute; inset:0; z-index:2; display:block; width:100%; height:100%; pointer-events:none; }
+  .hero-logo-wrap .hero-logo { transition:opacity .42s ease; }
+  .hero-logo-wrap.vyntra-particles-on .hero-logo { opacity:.12 !important; }
+  .vyntra-fx-launch-wrap{position:relative;z-index:8;display:flex;justify-content:center;margin:8px auto 16px}
+  .vyntra-fx-launch{appearance:none;display:inline-flex;align-items:center;gap:9px;padding:9px 15px;border:1px solid rgba(229,187,131,.42);border-radius:999px;background:rgba(12,10,9,.82);color:#f2d4a9;font:600 .66rem/1.2 "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;box-shadow:0 8px 28px rgba(0,0,0,.28);backdrop-filter:blur(12px);transition:transform .2s,border-color .2s,background .2s}
+  .vyntra-fx-launch:hover{transform:translateY(-2px);border-color:#ff9a56;background:rgba(28,18,12,.94)}
+  .vyntra-fx-launch .fx-dot{width:7px;height:7px;border-radius:50%;background:#ff9a56;box-shadow:0 0 12px #ff9a56}
+  .vyntra-fx-panel{width:min(920px,calc(100vw - 28px));margin:0 auto 18px;padding:16px;border:1px solid rgba(229,187,131,.27);border-radius:18px;background:linear-gradient(145deg,rgba(18,15,13,.97),rgba(8,8,8,.96));box-shadow:0 20px 70px rgba(0,0,0,.5);text-align:left;backdrop-filter:blur(18px)}
+  .vyntra-fx-panel[hidden]{display:none}
+  .vyntra-fx-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:12px}
+  .vyntra-fx-title{color:#f4e2c8;font:600 .75rem/1.4 "JetBrains Mono",monospace;letter-spacing:.13em;text-transform:uppercase}
+  .vyntra-fx-subtitle{color:#b9aa98;font-size:.78rem;margin-top:4px}
+  .vyntra-fx-close{border:1px solid rgba(255,255,255,.18);border-radius:99px;background:transparent;color:#e9ddcf;padding:5px 10px;cursor:pointer;font-size:.72rem}
+  .vyntra-fx-active{color:#ffbd82;font:600 .68rem "JetBrains Mono",monospace;margin:0 0 12px}
+  .vyntra-fx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .vyntra-fx-option{min-width:0;display:flex;align-items:flex-start;gap:8px;padding:10px 9px;border:1px solid rgba(255,255,255,.11);border-radius:11px;background:rgba(255,255,255,.035);color:#eee5da;text-align:left;cursor:pointer;transition:border-color .18s,background .18s,transform .18s}
+  .vyntra-fx-option:hover{border-color:rgba(229,187,131,.55);transform:translateY(-1px)}
+  .vyntra-fx-option[aria-pressed="true"]{border-color:#e5bb83;background:rgba(229,187,131,.13);box-shadow:inset 0 0 0 1px rgba(229,187,131,.12)}
+  .vyntra-fx-number{flex:0 0 auto;color:#c08d57;font:600 .61rem "JetBrains Mono",monospace;padding-top:2px}
+  .vyntra-fx-name{display:block;font-size:.72rem;font-weight:600;line-height:1.25}
+  .vyntra-fx-category{display:block;color:#a99b89;font-size:.6rem;line-height:1.25;margin-top:4px}
+  .vyntra-fx-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:13px;color:#a99b89;font-size:.68rem}
+  .vyntra-fx-reset{appearance:none;border:0;background:none;color:#e5bb83;font-size:.68rem;text-decoration:underline;cursor:pointer;padding:4px}
+  @media(max-width:760px){.vyntra-fx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vyntra-fx-panel{padding:12px}.vyntra-fx-option{padding:9px 8px}.vyntra-fx-foot{align-items:flex-start;flex-direction:column}}
+  @media(prefers-reduced-motion:reduce){.hero-logo-wrap .vyntra-particle-canvas{display:none!important}.hero-logo-wrap.vyntra-particles-on .hero-logo{opacity:1!important}.vyntra-fx-launch,.vyntra-fx-option{transition:none!important}}
+</style>
+<meta name="vyntra-default-effect" content="repel">
+
+<style id="vyntra-inferno-logo-studio-style">
+  .hero-logo-wrap{position:relative;isolation:isolate}
+  .hero-logo-wrap::before{content:"";position:absolute;inset:9% 4%;z-index:0;pointer-events:none;border-radius:50%;opacity:0;filter:blur(24px);background:radial-gradient(ellipse at 50% 55%,rgba(255,91,26,.32),rgba(210,43,12,.13) 43%,transparent 72%);transition:opacity .5s ease}
+  .hero-logo-wrap.vyntra-fire-active::before{opacity:1;animation:vnInfernoHalo 2.2s ease-in-out infinite alternate}
+  .hero-logo-wrap.vyntra-fire-active #heroLogo{filter:drop-shadow(0 0 9px rgba(255,91,28,.85)) drop-shadow(0 0 24px rgba(255,112,35,.62)) drop-shadow(0 0 55px rgba(180,36,9,.45));animation:vnInfernoFlicker 1.4s ease-in-out infinite alternate}
+  .hero-logo-wrap.vyntra-fire-active .vyntra-particle-canvas{filter:drop-shadow(0 0 5px rgba(255,112,34,.5))}
+  @keyframes vnInfernoHalo{from{transform:scale(.96);opacity:.58}to{transform:scale(1.06);opacity:1}}
+  @keyframes vnInfernoFlicker{0%,100%{filter:drop-shadow(0 0 8px rgba(255,91,28,.7)) drop-shadow(0 0 24px rgba(255,112,35,.55))}45%{filter:drop-shadow(0 0 14px rgba(255,177,72,.9)) drop-shadow(0 0 36px rgba(255,75,20,.72))}72%{filter:drop-shadow(0 0 10px rgba(255,107,31,.82)) drop-shadow(0 0 29px rgba(180,36,9,.58))}}
+  .bio-logo{width:min(100%,290px);max-height:118px;object-fit:contain;object-position:left center;margin:0 0 15px;filter:drop-shadow(0 0 16px rgba(255,113,56,.24))}
+  .bio-logo[hidden]{display:none!important}
+  #bioLogoWordmark[hidden]{display:none!important}
+  #vyntraUltimate .vu-logo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  #vyntraUltimate .vu-logo-card{padding:16px;border:1px solid rgba(229,187,131,.22);border-radius:13px;background:linear-gradient(145deg,#191510,#0d0b09);min-width:0}
+  #vyntraUltimate .vu-logo-preview{height:150px;display:grid;place-items:center;margin:12px 0;padding:14px;border:1px dashed rgba(229,187,131,.24);border-radius:10px;background:radial-gradient(circle at 50% 45%,rgba(255,117,48,.11),transparent 67%),#080706;overflow:hidden}
+  #vyntraUltimate .vu-logo-preview img{max-width:100%;max-height:120px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(255,120,50,.2))}
+  #vyntraUltimate .vu-logo-preview .vu-logo-placeholder{color:#d9b988;font:700 21px Manrope,sans-serif;letter-spacing:.16em;text-align:center}
+  #vyntraUltimate .vu-logo-card h3{margin:0 0 5px;color:#f0dfc3;font-size:15px}
+  #vyntraUltimate .vu-logo-card p{color:#a99f90;font-size:11px;line-height:1.65;margin:0}
+  #vyntraUltimate .vu-logo-card input[type=file]{width:100%;margin:12px 0 5px;padding:10px;border:1px solid #ffffff20;border-radius:8px;background:#ffffff08;color:#d9d0c5;font-size:11px}
+  #vyntraUltimate .vu-logo-file-note{display:block;color:#988a78;font-size:10px;line-height:1.55;margin-top:7px}
+  #vyntraUltimate .vu-logo-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  #vyntraUltimate .vu-logo-actions .vu-btn{font-size:10px}
+  #vyntraUltimate .vu-logo-status{min-height:16px;color:#caa777;font-size:10px;margin-top:8px}
+  #vyntraUltimate .vu-fire-ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+  #vyntraUltimate .vu-fire-idea{padding:10px 12px;border:1px solid #ffffff16;border-radius:9px;background:#ffffff06;color:#e7d9c7;font-size:11px;line-height:1.45}
+  #vyntraUltimate .vu-fire-idea b{display:block;color:#d69b62;font:600 9px 'JetBrains Mono',monospace;margin-bottom:4px;letter-spacing:.08em}
+  @media(max-width:760px){#vyntraUltimate .vu-logo-grid{grid-template-columns:1fr}#vyntraUltimate .vu-logo-preview{height:120px}#vyntraUltimate .vu-fire-ideas{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){.hero-logo-wrap.vyntra-fire-active::before,.hero-logo-wrap.vyntra-fire-active #heroLogo{animation:none!important}.hero-logo-wrap.vyntra-fire-active #heroLogo{filter:drop-shadow(0 0 10px rgba(255,113,56,.45))}}
+</style>
+
+
+<style id="vyntra-v20-wide-layout-fix">
+  /* VŸNTRA 20.0 — restaura o canvas em largura total sem estreitar a página. */
+  html, body {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  html { min-width: 320px; }
+  body {
+    min-width: 320px;
+    overflow-x: clip;
+    position: relative;
+  }
+  main, .hero, .section, footer { width: 100%; max-width: none; }
+  .wrap {
+    width: var(--page, min(1180px, calc(100% - 40px)));
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero {
+    width: 100vw !important;
+    max-width: none !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+  }
+  .admin-overlay {
+    width: 100vw;
+    max-width: none;
+  }
+  .admin-shell {
+    width: min(1240px, calc(100vw - 36px));
+    max-width: calc(100vw - 36px);
+  }
+  #vyntraUltimate {
+    width: 100vw !important;
+    max-width: none !important;
+    left: 0 !important;
+    right: 0 !important;
+  }
+  #vyntraUltimate .vu-layout {
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+  }
+  #vyntraUltimate .vu-main { min-width: 0; }
+  @media (max-width: 650px) {
+    .wrap { width: calc(100% - 28px); }
+    .admin-shell { width: calc(100vw - 20px); max-width: calc(100vw - 20px); }
+  }
+</style>
+
+
+<style id="vyntra-readability-fix-20">
+/* Leitura integral: o modo Booker's Focus não apaga nem reduz a opacidade das informações. */
+body.booker-focus .section:not(#sobre):not(#trajetoria):not(#booking),
+body.booker-focus .section:not(#sobre):not(#trajetoria):not(#booking):hover {
+  opacity: 1 !important;
+  filter: none !important;
+}
+/* Contraste consistente para os textos informativos principais, sem alterar conteúdo ou estrutura. */
+.section-lead,
+.brief-item span,
+.bio-card p,
+.bio-copy,
+.bio-copy p,
+.short-bio,
+.stat span {
+  opacity: 1 !important;
+  color: #d4cdc2;
+}
+/* Textos secundários do Motion Control continuam legíveis no painel. */
+#vyntraUltimate .vu-motion-hero p,
+#vyntraUltimate .vu-motion-toggle small,
+#vyntraUltimate .vu-motion-card em,
+#vyntraUltimate .vu-motion-disclaimer,
+#vyntraUltimate .vu-motion-result-count {
+  opacity: 1 !important;
+  color: #d2c8b8 !important;
+}
+#vyntraUltimate .vu-motion-number { color: #e0b477 !important; }
+</style>
+
+
+<style id="vyntra-final-contrast-admin-repair">
+/* Keep all public sections fully readable, including when Booker Focus has been toggled. */
+body.booker-focus .section,
+body.booker-focus .section:not(#sobre):not(#trajetoria):not(#booking),
+body.booker-focus .section:not(#sobre):not(#trajetoria):not(#booking):hover {
+  opacity: 1 !important;
+  filter: none !important;
+}
+/* Text-bearing content: restore full opacity and a readable warm ivory contrast. */
+body .section :is(p, li, dd, dt, blockquote, figcaption),
+body .section :is(.bio-copy, .bio-copy p, .short-bio, .section-lead, .section-copy,
+  .description, .tile-copy, .panel-copy, .note, .muted-copy, .brief-item span,
+  .bio-card p, .admin-help, .media-card p) {
+  opacity: 1 !important;
+  color: #ddd5c9 !important;
+}
+body .section :is(.brief-item small, .kicker, .eyebrow, .section-kicker, .section-head .kicker) {
+  opacity: 1 !important;
+  color: #e5bb83 !important;
+}
+/* Never dim the main presskit content or its children due to focus / reveal states. */
+body.booker-focus main .section,
+body.booker-focus main .section *:not(canvas):not(video) {
+  text-shadow: none;
+}
+/* Admin panel copy and form labels must also remain readable. */
+#vyntraUltimate, #vyntraUltimate p, #vyntraUltimate label,
+#vyntraUltimate .vu-sub, #vyntraUltimate .vu-note,
+#vyntraUltimate .vu-card p, #vyntraUltimate .vu-motion-card em,
+#vyntraUltimate .vu-motion-disclaimer, #vyntraUltimate .vu-status,
+#vyntraAdminAuth p, #vyntraAdminAuth .auth-foot {
+  opacity: 1 !important;
+}
+#vyntraUltimate .vu-sub, #vyntraUltimate .vu-note,
+#vyntraUltimate .vu-card p, #vyntraUltimate .vu-motion-card em,
+#vyntraUltimate .vu-motion-disclaimer { color: #d4cbbb !important; }
+#vyntraUltimate .vu-help, #vyntraUltimate .vu-field-hint,
+#vyntraUltimate .vu-muted { color: #c5b9a7 !important; }
+</style>
+
+
+<script id="vyntra-storage-compat">
+(()=>{
+  function memoryStorage(){
+    const data=new Map();
+    return {
+      getItem:key=>data.has(String(key))?data.get(String(key)):null,
+      setItem:(key,value)=>data.set(String(key),String(value)),
+      removeItem:key=>data.delete(String(key)),
+      clear:()=>data.clear(),
+      key:index=>Array.from(data.keys())[index]??null,
+      get length(){return data.size}
+    };
+  }
+  ['localStorage','sessionStorage'].forEach(name=>{
+    try{
+      const storage=window[name];
+      const test='__vyntra_storage_probe__';
+      storage.setItem(test,'1');
+      storage.removeItem(test);
+    }catch(error){
+      try{Object.defineProperty(window,name,{configurable:true,value:memoryStorage()});}
+      catch(overrideError){}
+    }
+  });
+})();
+</script>
 </head>
 
 <body>
@@ -1592,7 +1806,8 @@ html.vn-tab-hidden .vn-premium-wave i{animation-play-state:paused}
 
         <div class="bio">
           <aside class="bio-card spotlight glow-card">
-            <strong>VŸNTRA</strong>
+            <img id="bioLogo" class="bio-logo" src="" alt="Logo VŸNTRA na BIO" hidden>
+            <strong id="bioLogoWordmark">VŸNTRA</strong>
             <p data-i18n="bioIntro">DJ e produtor de música eletrônica de Santo André, no ABC Paulista, com 8 anos de trajetória.</p>
             <div class="short-bio">
               <small data-i18n="shortBioLabel">Bio curta · divulgação</small>
@@ -3133,23 +3348,62 @@ ${new Date(x.createdAt).toLocaleString("pt-BR")}</p><div class="item-actions"><b
     .vyntra-support-card p{margin:8px 0 0;color:var(--muted);font-size:.78rem}
     .vyntra-support-card a{display:inline-block;margin-top:9px;color:var(--gold);font-size:.72rem}
     @media(max-width:650px){.vyntra-support-grid{grid-template-columns:1fr}}
+
+
+    /* VŸNTRA MOTION CONTROL · PREMIUM MARKERS */
+    #vyntraUltimate .vu-premium-star,#vyntraUltimate .vu-premium-legend{display:inline-flex;align-items:center;gap:5px;color:#ffd77c;border:1px solid rgba(255,205,103,.42);background:linear-gradient(135deg,rgba(255,197,80,.16),rgba(255,112,42,.08));border-radius:999px;padding:4px 8px;font:800 9px Manrope,Arial,sans-serif;letter-spacing:.08em;white-space:nowrap}
+    #vyntraUltimate .vu-premium-star{font-size:8px;padding:3px 6px}
+    #vyntraUltimate .vu-motion-library-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    #vyntraUltimate .vu-motion-library-head h3{margin-bottom:4px}
+    #vyntraUltimate .vu-motion-result-count{margin-top:12px;color:#b9aa92;font:10px "JetBrains Mono",monospace;letter-spacing:.04em}
+    #vyntraUltimate .vu-motion-toolbar{grid-template-columns:minmax(170px,1.5fr) minmax(140px,1fr) minmax(145px,1fr)}
+    #vyntraUltimate .vu-motion-card[hidden]{display:none!important}
+    #vyntraUltimate .vu-motion-card .vu-motion-card-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    @media(max-width:680px){#vyntraUltimate .vu-motion-toolbar{grid-template-columns:1fr}#vyntraUltimate .vu-premium-legend{margin-bottom:8px}}
+
+    /* VŸNTRA MOTION CONTROL · 100 PRESETS IN ADMIN */
+    #vyntraUltimate .vu-motion-hero{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px;padding:18px;border:1px solid rgba(229,187,131,.28);border-radius:14px;background:radial-gradient(circle at 12% 50%,rgba(255,113,56,.13),transparent 42%),linear-gradient(135deg,#191510,#0b0908)}
+    #vyntraUltimate .vu-motion-hero h3{margin:4px 0 7px;color:#f0dfc3;font-size:clamp(18px,2.4vw,25px)}
+    #vyntraUltimate .vu-motion-hero p{max-width:720px;color:#a99f90;font-size:11px;line-height:1.7;margin:0}
+    #vyntraUltimate .vu-motion-count{min-width:92px;text-align:center;padding:12px;border:1px solid #d8b77c55;border-radius:12px;background:#d8b77c10}
+    #vyntraUltimate .vu-motion-count strong{display:block;color:#f0ce94;font:800 30px Manrope,sans-serif}
+    #vyntraUltimate .vu-motion-count span{display:block;color:#b6a58d;font:9px "JetBrains Mono",monospace;letter-spacing:.12em}
+    #vyntraUltimate .vu-motion-toolbar{display:grid;grid-template-columns:minmax(180px,1fr) minmax(160px,.55fr);gap:10px;margin:14px 0}
+    #vyntraUltimate .vu-motion-toolbar input,#vyntraUltimate .vu-motion-toolbar select{width:100%;min-width:0;padding:11px 12px;border:1px solid #ffffff22;border-radius:8px;background:#080706;color:#eee5da;font:11px Manrope,sans-serif}
+    #vyntraUltimate .vu-motion-toggle{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 14px;margin:12px 0;border:1px solid #d8b77c44;border-radius:10px;background:#d8b77c0b}
+    #vyntraUltimate .vu-motion-toggle strong{display:block;color:#f0dfc3;font-size:11px}
+    #vyntraUltimate .vu-motion-toggle small{display:block;color:#a99f90;font-size:10px;margin-top:4px;line-height:1.5}
+    #vyntraUltimate .vu-motion-toggle input{width:18px;height:18px;accent-color:#c49a5b;flex:none}
+    #vyntraUltimate .vu-motion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+    #vyntraUltimate .vu-motion-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;min-height:106px;padding:12px;border:1px solid #ffffff1a;border-radius:10px;background:linear-gradient(145deg,#ffffff08,#0003);color:#eee5da;text-align:left;cursor:pointer;transition:border-color .18s,transform .18s,background .18s}
+    #vyntraUltimate .vu-motion-card:hover{transform:translateY(-2px);border-color:#d8b77c99;background:#d8b77c12}
+    #vyntraUltimate .vu-motion-card.is-active{border-color:#e5bb83;background:linear-gradient(145deg,#d8b77c20,#ffffff05);box-shadow:inset 0 0 0 1px #d8b77c22}
+    #vyntraUltimate .vu-motion-card[hidden]{display:none!important}
+    #vyntraUltimate .vu-motion-card-top{display:flex;justify-content:space-between;align-items:center;width:100%;gap:8px}
+    #vyntraUltimate .vu-motion-number{color:#c08d57;font:600 9px "JetBrains Mono",monospace}
+    #vyntraUltimate .vu-motion-status{color:#9fd0a6;font:9px "JetBrains Mono",monospace}
+    #vyntraUltimate .vu-motion-card strong{font:700 11px/1.35 Manrope,sans-serif;color:#f3e7d5}
+    #vyntraUltimate .vu-motion-card em{font:9px/1.4 Manrope,sans-serif;color:#a99f90;font-style:normal}
+    #vyntraUltimate .vu-motion-apply{margin-top:auto;color:#e5bb83;font:600 9px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+    #vyntraUltimate .vu-motion-disclaimer{margin-top:13px;color:#928777;font-size:10px;line-height:1.65}
+    @media(max-width:850px){#vyntraUltimate .vu-motion-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#vyntraUltimate .vu-motion-hero{grid-template-columns:1fr auto}}
+    @media(max-width:480px){#vyntraUltimate .vu-motion-toolbar{grid-template-columns:1fr}#vyntraUltimate .vu-motion-count{min-width:72px;padding:9px}#vyntraUltimate .vu-motion-count strong{font-size:24px}#vyntraUltimate .vu-motion-grid{gap:6px}#vyntraUltimate .vu-motion-card{min-height:100px;padding:9px}}
+
 </style>
 <button id="vyntraUltimateLaunch" type="button" aria-haspopup="dialog">✦ VŸNTRA ADMIN</button>
 <div id="vyntraUltimate" role="dialog" aria-modal="true" aria-label="VŸNTRA Ultimate Admin">
  <div class="vu-layout">
   <aside class="vu-side"><div class="vu-brand"><b>VŸNTRA</b><span>ULTIMATE ADMIN · LOCAL EDITION 8.3</span></div><nav class="vu-nav" id="vuNav">
-   <button class="active" data-page="overview"><i>◈</i> Visão executiva</button><button data-page="career"><i>♙</i> Carreira & CRM</button><button data-page="agenda"><i>▦</i> Agenda & tarefas</button><button data-page="finance"><i>＄</i> Financeiro</button><button data-page="marketing"><i>✧</i> Marketing & marca</button><button data-page="studio"><i>♫</i> Music Lab</button><button data-page="support"><i>✦</i> Track Support</button><button data-page="library"><i>▤</i> Biblioteca & documentos</button><button data-page="system"><i>⚙</i> Sistema & segurança</button>
+   <button class="active" data-page="overview"><i>◈</i> Visão executiva</button><button data-page="career"><i>♙</i> Carreira & CRM</button><button data-page="agenda"><i>▦</i> Agenda & tarefas</button><button data-page="finance"><i>＄</i> Financeiro</button><button data-page="marketing"><i>✧</i> Marketing & marca</button><button data-page="studio"><i>♫</i> Music Lab</button><button data-page="support"><i>✦</i> Track Support</button><button data-page="library"><i>▤</i> Biblioteca & documentos</button><button data-page="system"><i>⚙</i> Sistema & segurança</button><button data-page="motion"><i>✧</i> Motion Control · 1.000 efeitos</button><button data-page="logos"><i>◈</i> Logos & identidade</button>
   </nav></aside>
-  <main class="vu-main"><header class="vu-head"><div><div class="vu-eyebrow">ARTIST MANAGEMENT · CREATIVE INTELLIGENCE · CONTROL CENTER</div><h2 id="vuTitle">Visão executiva</h2><p class="vu-sub" id="vuSubtitle">Sua carreira em um só lugar. Dados armazenados neste navegador.</p></div><button class="vu-close" id="vuClose" type="button">Fechar ×</button></header><div id="vuContent"></div><div class="vu-status" id="vuStatus" role="status" aria-live="polite"></div></main>
- </div>
-</div>
+  <main class="vu-main"><header class="vu-head"><div><div class="vu-eyebrow">ARTIST MANAGEMENT · CREATIVE INTELLIGENCE · CONTROL CENTER</div><h2 id="vuTitle">Visão executiva</h2><p class="vu-sub" id="vuSubtitle">Sua carreira em um só lugar. Dados armazenados neste navegador.</p></div><button class="vu-close" id="vuClose" type="button">Fechar ×</button></header><div id="vuContent"></div><div class="vu-status" id="vuStatus" aria-live="polite"></div></main></div></div>
 <script id="vyntra-ultimate-admin-app">
 (()=>{'use strict';
 const KEY='vyntra_presskit_admin_v1', AUDIT='vyntra_presskit_admin_audit_v1', $=id=>document.getElementById(id);
 const defaults={events:[],gigs:[],photos:[],tracks:[],supports:[],bookings:[],contacts:[],proposals:[],finance:[],tasks:[],contracts:[],notes:[],campaigns:[],releases:[],projects:[],ideas:[],presets:[],brandAssets:[],reminders:[],automations:[],settings:{}};
 let data=structuredClone(defaults),audit=[];
 const schemas={supports:{label:'Track Support',fields:[['track','Faixa / música','text'],['artist','DJ / artista que tocou','text'],['supportType','Tipo de suporte','select','Played in set|Supported|Radio support|Playlist support|Featured in mix'],['date','Data / ano','text'],['platform','Plataforma / evento','text'],['url','Link da prova / set / postagem','url'],['note','Observação / contexto','textarea'],['visible','Exibir no presskit público','select','Sim|Não']]},contacts:{label:'Contratante / contato',fields:[['name','Nome / empresa','text'],['person','Pessoa de contato','text'],['phone','Telefone','text'],['email','E-mail','email'],['city','Cidade','text'],['type','Tipo (club, festival...)','text'],['notes','Observações','textarea']]},proposals:{label:'Proposta comercial',fields:[['client','Contratante','text'],['event','Evento','text'],['date','Data','date'],['place','Local','text'],['fee','Cachê (R$)','number'],['valid','Validade','date'],['status','Status','select','Rascunho|Enviada|Em negociação|Aprovada|Recusada'],['package','Pacote','text'],['terms','Condições','textarea']]},finance:{label:'Lançamento financeiro',fields:[['desc','Descrição','text'],['type','Tipo','select','Receita|Despesa'],['amount','Valor (R$)','number'],['date','Data','date'],['category','Categoria','text'],['status','Status','select','Pendente|Pago|Recebido'],['notes','Observações','textarea']]},tasks:{label:'Tarefa',fields:[['title','Tarefa','text'],['due','Prazo','date'],['priority','Prioridade','select','Baixa|Média|Alta|Urgente'],['category','Categoria','text'],['details','Detalhes','textarea']]},contracts:{label:'Documento / contrato',fields:[['client','Contratante','text'],['event','Evento','text'],['date','Data','date'],['fee','Valor (R$)','number'],['terms','Condições e observações','textarea']]},notes:{label:'Nota de carreira',fields:[['title','Título','text'],['category','Categoria','text'],['body','Conteúdo','textarea']]},events:{label:'Data pública',fields:[['name','Nome do evento','text'],['date','Data','date'],['place','Local','text'],['url','Link','url']]},gigs:{label:'Apresentação realizada',fields:[['name','Evento','text'],['date','Data','date'],['place','Local / cidade','text'],['description','Descrição','textarea'],['url','Link','url']]},campaigns:{label:'Campanha social',fields:[['title','Nome da campanha','text'],['channel','Canal','text'],['date','Data de publicação','date'],['status','Status','select','Ideia|Planejada|Produzida|Publicada'],['copy','Texto / legenda','textarea']]},releases:{label:'Lançamento musical',fields:[['title','Título','text'],['kind','Formato','select','Single|EP|Remix|Album|Set'],['releaseDate','Data de lançamento','date'],['status','Etapa','select','Ideia|Produção|Mixagem|Masterização|Distribuição|Lançado'],['platforms','Plataformas digitais onde está disponível','platforms'],['url','Link principal do lançamento','url'],['notes','Observações','textarea']]},projects:{label:'Projeto musical',fields:[['title','Nome do projeto','text'],['bpm','BPM','number'],['key','Tom / escala','text'],['stage','Etapa','select','Ideia|Composição|Arranjo|Sound design|Mixagem|Masterização|Finalizado'],['folder','Pasta / caminho local','text'],['notes','Notas','textarea']]},ideas:{label:'Ideia musical',fields:[['title','Título / conceito','text'],['category','Categoria','text'],['body','Descrição / referência','textarea']]},presets:{label:'Preset / recurso',fields:[['name','Nome','text'],['plugin','Plugin / instrumento','text'],['category','Categoria','text'],['location','Local do arquivo','text'],['notes','Observações','textarea']]},brandAssets:{label:'Ativo de marca',fields:[['name','Nome do ativo','text'],['kind','Tipo','text'],['url','Link / caminho','text'],['notes','Observações','textarea']]},reminders:{label:'Lembrete',fields:[['title','Lembrete','text'],['date','Data','date'],['details','Detalhes','textarea']]}};
-const titles={overview:['Visão executiva','Resumo da operação artística e atalhos para os módulos.'],career:['Carreira & CRM','Relacionamentos, negociações, propostas e histórico de apresentações.'],agenda:['Agenda & tarefas','Datas, compromissos, tarefas e lembretes locais.'],finance:['Financeiro','Receitas, despesas, cachês e relatórios.'],marketing:['Marketing & marca','Planejamento de conteúdo, campanhas e identidade artística.'],studio:['Music Lab','Projetos musicais, ideias, lançamentos, plataformas digitais e biblioteca de presets.'],support:['Track Support','Registro de DJs, artistas, rádios e playlists que apoiaram ou tocaram suas produções.'],library:['Biblioteca & documentos','Ativos, contratos, notas, exportações e documentos.'],system:['Sistema & segurança','Backups, auditoria local, diagnóstico e preferências.']};
+const titles={overview:['Visão executiva','Resumo da operação artística e atalhos para os módulos.'],career:['Carreira & CRM','Relacionamentos, negociações, propostas e histórico de apresentações.'],agenda:['Agenda & tarefas','Datas, compromissos, tarefas e lembretes locais.'],finance:['Financeiro','Receitas, despesas, cachês e relatórios.'],marketing:['Marketing & marca','Planejamento de conteúdo, campanhas e identidade artística.'],studio:['Music Lab','Projetos musicais, ideias, lançamentos, plataformas digitais e biblioteca de presets.'],support:['Track Support','Registro de DJs, artistas, rádios e playlists que apoiaram ou tocaram suas produções.'],library:['Biblioteca & documentos','Ativos, contratos, notas, exportações e documentos.'],system:['Sistema & segurança','Backups, auditoria local, diagnóstico e preferências.'],motion:['Motion Control · 1.000 efeitos','Controle da identidade visual da logo VŸNTRA com aplicação em um clique.'],logos:['Logos & identidade','Envie, visualize, substitua e restaure separadamente a logo principal e a logo da BIO.']};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>(Number(n)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 function read(){try{const x=JSON.parse(localStorage.getItem(KEY)||'{}');data={...structuredClone(defaults),...x};for(const k of Object.keys(defaults))if(Array.isArray(defaults[k])&&!Array.isArray(data[k]))data[k]=[];for(const k of Object.keys(data))if(Array.isArray(data[k]))data[k].forEach(item=>{if(item&&typeof item==='object'&&!item.id)item.id=uid()});}catch(e){data=structuredClone(defaults)}try{audit=JSON.parse(localStorage.getItem(AUDIT)||'[]');if(!Array.isArray(audit))audit=[]}catch(e){audit=[]}}
@@ -3171,17 +3425,62 @@ function pageStudio(){return `<div class="vu-grid">${card('PROJETOS',data.projec
 function pageSupport(){const shown=(data.supports||[]).filter(x=>x.visible!=='Não').length;return `<div class="vu-grid">${card('SUPPORTS CADASTRADOS',(data.supports||[]).length,'Registros de apoio')}${card('EXIBIDOS NO PRESSKIT',shown,'Visíveis ao público')}${card('COM LINK / PROVA',(data.supports||[]).filter(x=>x.url).length,'Referências verificáveis')}</div><section class="vu-panel"><h3>Como usar esta área</h3><p class="vu-note">Cadastre DJs e artistas que tocaram sua faixa em sets, rádios, playlists ou mixes. Use “Played in set” quando a música foi efetivamente tocada; “Supported” para apoio declarado. Sempre que possível, adicione um link público que comprove o suporte. Só registros marcados como “Sim” aparecem no presskit.</p></section>${moduleBlock('supports')}`}
 function pageLibrary(){return `<div class="vu-grid">${card('CONTRATOS',data.contracts.length,'Documentos-base')}${card('NOTAS',data.notes.length,'Anotações')}${card('FOTOS',data.photos.length,'Materiais do presskit')}${card('MÚSICAS / SETS',data.tracks.length,'Links cadastrados')}</div>${moduleBlock('contracts')}${moduleBlock('notes')}<section class="vu-panel"><h3>Biblioteca original do presskit</h3><p class="vu-note">Os arquivos já vinculados ao HTML continuam preservados. Use o Brand Center para adicionar novos caminhos ou links.</p>${data.photos.concat(data.tracks).slice(0,12).map(x=>`<div class="vu-item"><div><strong>${esc(x.name)}</strong><p>${esc(x.url||x.platform||'')}</p></div></div>`).join('')||'<div class="vu-empty">Nenhum item novo cadastrado aqui.</div>'}</section><section class="vu-panel"><h3>Gerar documento</h3><p class="vu-note">Crie um documento de resumo com dados de carreira e financeiro para imprimir ou salvar em PDF.</p><button class="vu-btn primary" data-print="summary">Gerar resumo executivo</button></section>`}
 function pageSystem(){const bytes=new Blob([JSON.stringify(data)]).size;return `<div class="vu-grid">${card('ARMAZENAMENTO',`${(bytes/1024).toFixed(1)} KB`,'Estimativa dos dados administrativos')}${card('REGISTROS DE AUDITORIA',audit.length,'Histórico neste navegador')}${card('COLEÇÕES',Object.keys(data).filter(k=>Array.isArray(data[k])).length,'Áreas de dados')}${card('MODO', 'LOCAL','Sem servidor ou domínio')}</div><section class="vu-panel"><h3>Backup & restauração</h3><p class="vu-note">Exporta seus registros e histórico de auditoria. Guarde o arquivo JSON em um local seguro. A importação substitui os dados atuais após confirmação.</p><div class="vu-actions"><button class="vu-btn primary" data-backup>Baixar backup completo JSON</button><label class="vu-btn">Restaurar backup JSON<input id="vuRestore" type="file" accept="application/json" hidden></label></div></section><section class="vu-panel"><h3>Diagnóstico local</h3><div class="vu-list"><div class="vu-item"><div><strong>Armazenamento local</strong><p>${(()=>{try{localStorage.setItem('__vu_test','1');localStorage.removeItem('__vu_test');return 'Disponível'}catch(e){return 'Indisponível / bloqueado'}})()}</p></div><span class="vu-pill">LOCAL</span></div><div class="vu-item"><div><strong>Dados administrativos</strong><p>${Object.keys(data).length} coleções / ${Object.values(data).filter(Array.isArray).reduce((a,x)=>a+x.length,0)} registros em listas</p></div></div><div class="vu-item"><div><strong>Proteção de acesso</strong><p>O painel exige senha de administrador neste navegador. Como o presskit é um arquivo local, esta senha é uma barreira de acesso à interface, não criptografia dos dados: alguém com acesso ao arquivo e às ferramentas do navegador ainda pode inspecionar o armazenamento.</p></div></div></div><button class="vu-btn" data-diagnose>Executar diagnóstico novamente</button></section><section class="vu-panel"><h3>Histórico de alterações</h3>${audit.slice(0,30).map(x=>`<div class="vu-item"><div><strong>${esc(x.action)} · ${esc(x.detail)}</strong><p>${new Date(x.at).toLocaleString('pt-BR')}</p></div></div>`).join('')||'<div class="vu-empty">Nenhuma alteração registrada ainda.</div>'}</section><section class="vu-panel"><h3>Perfis de equipe · preparação local</h3><p class="vu-note">Organização visual de responsabilidades. Isto não cria contas nem restringe acesso: qualquer pessoa com acesso ao navegador e ao arquivo pode abrir os dados locais.</p><div class="vu-kpirow"><span>Administrador · controle total</span><span>Manager · carreira / booking</span><span>Marketing · campanhas / marca</span><span>Produção · Music Lab</span></div></section>`}
-const renderers={overview:pageOverview,career:pageCareer,agenda:pageAgenda,finance:pageFinance,marketing:pageMarketing,studio:pageStudio,support:pageSupport,library:pageLibrary,system:pageSystem};let current='overview';
-function render(){const t=titles[current];$('vuTitle').textContent=t[0];$('vuSubtitle').textContent=t[1];$('vuContent').innerHTML=renderers[current]();$('vuNav').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.page===current));}
+function pageMotion(){
+const lib=window.VYNTRA_MOTION_CONTROL;
+const effects=lib?lib.effects:[];
+const settings=lib?lib.getSettings():{selectedEffect:'repel',randomEachVisit:false};
+const active=effects.find(x=>x.id===settings.selectedEffect);
+const cats=[...new Set(effects.map(x=>x.category))];
+const premiumCount=effects.filter(x=>x.premium).length;
+return `<section class="vu-motion-hero"><div><div class="vu-eyebrow">VŸNTRA · VISUAL IDENTITY CONTROL</div><h3>Motion Control Center</h3><p>Biblioteca com 1.000 presets. Os 100 efeitos Premium são identificados com estrela ★. A escolha e a configuração são controladas exclusivamente neste painel administrativo.</p><div class="vu-kpirow"><span>${effects.length} efeitos disponíveis</span><span>★ ${premiumCount} Premium</span><span>Aplicação em 1 clique</span></div></div><div class="vu-motion-count"><strong>${effects.length.toLocaleString('pt-BR')}</strong><span>PRESETS</span></div></section>
+<section class="vu-panel"><h3>Configuração atual</h3><div class="vu-item"><div><strong id="vuMotionCurrent">${esc(active?active.name:'Repulsão original')}</strong><p>${esc(active?active.category:'Partículas')} · ${settings.randomEachVisit?'Modo aleatório por visita ativado':'Efeito fixo selecionado'}</p></div><span class="vu-pill">${settings.randomEachVisit?'AUTO':'ATIVO'}</span></div>
+<label class="vu-motion-toggle"><span><strong>Sortear um efeito diferente a cada visita</strong><small>O navegador escolhe automaticamente entre os 1.000 presets. Desative para manter sempre o efeito selecionado.</small></span><input id="vuMotionRandom" type="checkbox" ${settings.randomEachVisit?'checked':''}></label>
+<div class="vu-actions"><button class="vu-btn primary" type="button" data-motion-randomize>Sortear efeito agora</button><button class="vu-btn" type="button" data-motion-reset>Restaurar efeito original</button></div></section>
+<section class="vu-panel"><div class="vu-motion-library-head"><div><h3>Biblioteca · 1.000 efeitos</h3><p class="vu-note">★ = efeito Premium. Selecione um cartão para aplicar na logo oficial.</p></div><span class="vu-premium-legend">★ ${premiumCount} PREMIUM</span></div>
+<div class="vu-motion-toolbar"><input id="vuMotionSearch" type="search" placeholder="Buscar efeito por nome..." aria-label="Buscar efeito"><select id="vuMotionCategory" aria-label="Filtrar por categoria"><option value="">Todas as categorias</option>${cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select><select id="vuMotionTier" aria-label="Filtrar por categoria Premium"><option value="">Todos os níveis</option><option value="premium">★ Efeitos Premium</option><option value="standard">Efeitos padrão</option></select></div>
+<div class="vu-motion-grid" id="vuMotionGrid">${effects.map((x,i)=>`<button type="button" class="vu-motion-card ${x.id===settings.selectedEffect?'is-active':''}" data-motion-card data-motion-apply="${esc(x.id)}" data-name="${esc(x.name.toLowerCase())}" data-category="${esc(x.category)}" data-premium="${x.premium?'true':'false'}"><span class="vu-motion-card-top"><span class="vu-motion-number">${String(i+1).padStart(4,'0')}</span>${x.premium?'<span class="vu-premium-star" title="Efeito Premium">★ PREMIUM</span>':''}${x.id===settings.selectedEffect?'<span class="vu-motion-status">ATIVO</span>':''}</span><strong>${esc(x.name)}</strong><em>${esc(x.category)}</em><span class="vu-motion-apply">Aplicar agora ↗</span></button>`).join('')||'<div class="vu-empty">A biblioteca de efeitos ainda está inicializando. Reabra o painel.</div>'}</div>
+<div class="vu-motion-result-count" id="vuMotionResultCount">Exibindo ${effects.length} de ${effects.length} efeitos · ★ ${premiumCount} Premium</div>
+<p class="vu-motion-disclaimer">Os controles ficam disponíveis somente após desbloquear o Painel Administrativo. A seleção é salva no armazenamento local do navegador; não há sincronização em nuvem nesta versão HTML.</p></section>`;
+}
+function pageLogos(){
+return `<section class="vu-motion-hero"><div><div class="vu-eyebrow">VŸNTRA · BRAND ASSET CONTROL</div><h3>Logo Studio</h3><p>Gerencie a marca principal da abertura e uma versão independente para a BIO. Envie PNGs transparentes, confira a prévia e restaure a identidade original quando quiser.</p><div class="vu-kpirow"><span>2 áreas independentes</span><span>PNG transparente</span><span>Salvo neste navegador</span></div></div><div class="vu-motion-count"><strong>02</strong><span>LOGOS</span></div></section>
+<section class="vu-panel"><h3>Gerenciar arquivos oficiais</h3><p class="vu-note">Os arquivos são guardados no armazenamento local deste navegador. A logo principal atualiza o hero, a marca do menu e os elementos de assinatura. A logo da BIO só altera o bloco de apresentação na seção Sobre.</p><div class="vu-logo-grid">
+<article class="vu-logo-card"><div class="vu-eyebrow">01 · PRINCIPAL</div><h3>Logo principal VŸNTRA</h3><p>Aplicada na abertura do presskit e nos pontos de identidade visual ligados à marca principal.</p><div class="vu-logo-preview"><img id="vuMainLogoPreview" alt="Prévia da logo principal"><span class="vu-logo-placeholder" id="vuMainLogoFallback">VŸNTRA</span></div><input id="vuMainLogoFile" data-logo-upload="main" type="file" accept="image/png,.png" aria-label="Enviar PNG da logo principal"><span class="vu-logo-file-note">PNG com fundo transparente · até 8 MB · proporção horizontal recomendada.</span><div class="vu-logo-actions"><button class="vu-btn primary" type="button" data-logo-restore="main">Restaurar logo original</button></div><div class="vu-logo-status" id="vuMainLogoStatus" aria-live="polite">Logo original do presskit em uso.</div></article>
+<article class="vu-logo-card"><div class="vu-eyebrow">02 · BIO</div><h3>Logo da BIO</h3><p>Independente da principal. Você pode usar uma versão compacta, símbolo ou wordmark alternativo.</p><div class="vu-logo-preview"><img id="vuBioLogoPreview" alt="Prévia da logo da BIO" hidden><span class="vu-logo-placeholder" id="vuBioLogoFallback">BIO · VŸNTRA</span></div><input id="vuBioLogoFile" data-logo-upload="bio" type="file" accept="image/png,.png" aria-label="Enviar PNG da logo da BIO"><span class="vu-logo-file-note">PNG com fundo transparente · até 8 MB · melhor resultado com margem transparente ao redor.</span><div class="vu-logo-actions"><button class="vu-btn primary" type="button" data-logo-restore="bio">Remover e voltar ao texto</button></div><div class="vu-logo-status" id="vuBioLogoStatus" aria-live="polite">Assinatura textual VŸNTRA em uso na BIO.</div></article>
+</div></section>
+<section class="vu-panel"><h3>Como preparar seus PNGs</h3><div class="vu-kpirow"><span>Sem fundo branco ou preto</span><span>Alta resolução</span><span>Logo centralizada</span><span>Versão horizontal para o hero</span></div><p class="vu-note">A imagem que você enviou é uma composição de capa com retrato e textos. Para substituir só a marca, envie um PNG separado com transparência. O PNG oficial que já está incorporado ao HTML permanece como opção de restauração.</p></section><section class="vu-panel"><h3>Gerar um novo HTML com as logos</h3><p class="vu-note">Depois de enviar as logos, gere uma cópia independente do presskit com os arquivos incorporados no próprio HTML. Essa cópia já pode ser compartilhada com contratantes sem depender do armazenamento local deste navegador.</p><div class="vu-actions"><button class="vu-btn primary" type="button" data-logo-export>Baixar HTML com logos atuais ↓</button></div></section>`;
+}
+
+const renderers={overview:pageOverview,career:pageCareer,agenda:pageAgenda,finance:pageFinance,marketing:pageMarketing,studio:pageStudio,support:pageSupport,library:pageLibrary,system:pageSystem,motion:pageMotion,logos:pageLogos};let current='overview';
+function render(){const t=titles[current];$('vuTitle').textContent=t[0];$('vuSubtitle').textContent=t[1];$('vuContent').innerHTML=renderers[current]();$('vuNav').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.page===current));window.VYNTRA_BRAND_ASSETS?.refreshPreviews?.();}
 function go(page){if(!renderers[page])return;current=page;render();$('vyntraUltimate').querySelector('.vu-main').scrollTop=0}
 function download(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200)}
 function print(title,body){const w=window.open('','_blank');if(!w){alert('Permita pop-ups para gerar o documento.');return}w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>${esc(title)}</title><style>body{font:14px/1.6 Arial;color:#171717;max-width:850px;margin:40px auto;padding:0 24px}h1{border-bottom:2px solid #b38b4b;padding-bottom:12px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ddd;padding:8px;text-align:left}@media print{button{display:none}}</style><h1>${esc(title)}</h1>${body}<button onclick="print()">Imprimir / salvar PDF</button></html>`);w.document.close()}
 $('vyntraUltimateLaunch').addEventListener('click',()=>{$('vyntraUltimate').classList.add('open');read();render()});$('vuClose').addEventListener('click',()=>$('vyntraUltimate').classList.remove('open'));$('vyntraUltimate').addEventListener('click',e=>{if(e.target.id==='vyntraUltimate')$('vyntraUltimate').classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')$('vyntraUltimate').classList.remove('open')});$('vuNav').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(b)go(b.dataset.page)});
 $('vuContent').addEventListener('submit',e=>{const f=e.target.closest('[data-add]');if(!f)return;e.preventDefault();const kind=f.dataset.add,sc=schemas[kind],obj={id:uid(),createdAt:new Date().toISOString()};sc.fields.forEach(([k,,type])=>{obj[k]=type==='platforms'?Array.from(f.querySelectorAll('input[name="platforms"]:checked')).map(x=>x.value):(f.elements[k]?.value?.trim()??'')});if(kind==='tasks')obj.done=false;if(kind==='notes')obj.createdAt=new Date().toISOString();if(kind==='finance'||kind==='proposals'||kind==='contracts')obj.fee=Number(obj.fee)||0;if(kind==='finance')obj.amount=Number(obj.amount)||0;data[kind].push(obj);save(`${sc.label} salvo localmente.`)});
-$('vuContent').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.goto){go(b.dataset.goto);return}if(b.dataset.del){const {del,id}=b.dataset;if(confirm('Excluir este registro?')){data[del]=data[del].filter(x=>String(x.id)!==id);save('Registro excluído.')}return}if(b.dataset.toggle){const x=data[b.dataset.toggle].find(y=>String(y.id)===b.dataset.id);if(x){x.done=!x.done;save(x.done?'Tarefa concluída.':'Tarefa reaberta.')}return}if(b.dataset.printRecord){const x=data[b.dataset.printRecord].find(y=>String(y.id)===b.dataset.id);if(x){const lines=Object.entries(x).filter(([k,v])=>k!=='id'&&k!=='createdAt'&&v!==''&&v!==undefined).map(([k,v])=>`<p><b>${esc(k)}:</b> ${esc(v)}</p>`).join('');print(b.dataset.printRecord==='proposals'?'Proposta comercial VŸNTRA':'Documento-base de contratação VŸNTRA',lines)}return}if(b.dataset.edit){const kind=b.dataset.edit,x=data[kind].find(y=>String(y.id)===b.dataset.id),sc=schemas[kind];if(!x)return;const answers=[];for(const f of sc.fields){const current=f[2]==='platforms'?(Array.isArray(x[f[0]])?x[f[0]].join(', '):String(x[f[0]]||'')):x[f[0]]??'';const val=prompt(f[1]+(f[2]==='platforms'?' (separe por vírgulas)':''),current);if(val===null)return;answers.push([f[0],f[2]==='platforms'?val.split(',').map(v=>v.trim()).filter(Boolean):val])}answers.forEach(([k,v])=>x[k]=v);save('Registro atualizado.');return}if(b.hasAttribute('data-calc')){const gross=+$('vuGross').value||0,cost=+$('vuCosts').value||0,commission=Math.min(100,Math.max(0,+$('vuCommission').value||0));$('vuNet').value=money(gross-cost-gross*commission/100);return}if(b.dataset.caption!==undefined){const subject=$('vuCaptionSubject').value.trim()||'uma nova experiência',type=$('vuCaptionType').value;const templates={'Announcement':`Uma nova etapa está chegando. ${subject}.\n\nPrepare-se para viver a experiência VŸNTRA.\n\n#VYNTRA #ElectronicMusic #ComingSoon`,'New music':`Novo capítulo sonoro: ${subject}.\n\nUma jornada de melodias, grooves e atmosferas feita para a pista. Em breve.\n\n#VYNTRA #NewMusic #MelodicHouse`,'Booking':`VŸNTRA disponível para eventos, clubs e festivais.\n\n${subject}. Para booking e informações, entre em contato.\n\n#VYNTRA #Booking #DJ`,'Event recap':`Que energia! ${subject}.\n\nObrigado a todos que fizeram parte dessa experiência. Até a próxima pista.\n\n#VYNTRA #Dancefloor`,'Studio update':`Dentro do estúdio, novas ideias ganham forma. ${subject}.\n\nEm construção. Em breve, na pista.\n\n#VYNTRA #StudioSession`};$('vuCaptionOutput').value=templates[type];return}if(b.dataset.prompt!==undefined){$('vuPromptOutput').value=`VŸNTRA · MUSIC PRODUCTION BRIEF\nStyle: ${$('vuStyle').value}\nTempo: ${$('vuBpm').value} BPM\nTarget duration: ${$('vuDuration').value}\nMood: ${$('vuMood').value}\n\nCreate a complete original electronic track with a clear intro, progressive arrangement, breakdown, build-up, impactful drop, second development, outro and DJ-friendly transitions. Define drums, bass, harmonic layers, lead motifs, transitions, automation and mix priorities. Keep all musical elements original and organize the session for Ableton Live 12 Suite.`;return}if(b.dataset.copy){const el=$(b.dataset.copy);el.select();navigator.clipboard?.writeText(el.value).then(()=>$('vuStatus').textContent='Texto copiado.').catch(()=>{$('vuStatus').textContent='Selecione e copie o texto manualmente.'});return}if(b.hasAttribute('data-backup')){download('VYNTRA_ULTIMATE_ADMIN_BACKUP_'+new Date().toISOString().slice(0,10)+'.json',new Blob([JSON.stringify({format:'VYNTRA_ULTIMATE_ADMIN_BACKUP',version:'9.0',exportedAt:new Date().toISOString(),data,audit,analytics:(()=>{try{return JSON.parse(localStorage.getItem('vyntra_presskit_analytics_v1')||'{}')}catch(e){return {}}})()},null,2)],{type:'application/json'}));log('BACKUP','Backup completo exportado');return}if(b.dataset.csv!==undefined){const rows=[['Data','Tipo','Descrição','Categoria','Valor','Status'],...data.finance.map(x=>[x.date,x.type,x.desc,x.category,x.amount,x.status])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');download('VYNTRA_RELATORIO_FINANCEIRO.csv',new Blob([csv],{type:'text/csv;charset=utf-8'}));return}if(b.dataset.print){const rows=data.finance.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.type)}</td><td>${esc(x.desc)}</td><td>${money(x.amount)}</td><td>${esc(x.status)}</td></tr>`).join('');const body=b.dataset.print==='finance'?`<table><tr><th>Data</th><th>Tipo</th><th>Descrição</th><th>Valor</th><th>Status</th></tr>${rows}</table>`:`<p>Contatos: ${data.contacts.length} · Propostas: ${data.proposals.length} · Shows: ${data.gigs.length} · Tarefas: ${data.tasks.length}</p><p>Receitas: ${money(data.finance.filter(x=>x.type==='Receita').reduce((a,x)=>a+(+x.amount||0),0))}</p><p>Despesas: ${money(data.finance.filter(x=>x.type==='Despesa').reduce((a,x)=>a+(+x.amount||0),0))}</p>`;print('VŸNTRA · '+(b.dataset.print==='finance'?'Relatório financeiro':'Resumo executivo'),body);return}if(b.dataset.auto){const items=b.dataset.auto==='weekly'?['Revisar agenda e disponibilidade','Atualizar contatos e follow-ups','Conferir propostas em aberto','Revisar entradas e despesas','Planejar conteúdo da semana']:['Finalizar composição','Concluir arranjo e sound design','Revisar mixagem','Preparar master e capa','Organizar distribuição','Planejar campanha de lançamento'];items.forEach(title=>data.tasks.push({id:uid(),title,due:'',priority:'Média',category:b.dataset.auto==='weekly'?'Rotina':'Lançamento',details:'Checklist criado pelo VŸNTRA Admin 8.3',done:false}));save('Checklist criado com '+items.length+' tarefas.');return}if(b.hasAttribute('data-diagnose')){$('vuStatus').textContent='Diagnóstico concluído: interface carregada; armazenamento local testado; backup disponível. Revise espaço livre e mantenha cópias externas.';return}});
+$('vuContent').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.motionApply){const api=window.VYNTRA_MOTION_CONTROL;const ok=api&&api.apply(b.dataset.motionApply);if(ok){$('vuStatus').textContent='Efeito aplicado e salvo neste navegador. O presskit foi levado ao topo para visualizar a logo.';$('vyntraUltimate').classList.remove('open');window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}return}if(b.dataset.motionRandomize){const api=window.VYNTRA_MOTION_CONTROL;const picked=api&&api.randomize();if(picked){$('vuStatus').textContent='Efeito sorteado: '+picked.name+'. Aplicado e salvo.';$('vyntraUltimate').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}return}if(b.dataset.motionReset){const api=window.VYNTRA_MOTION_CONTROL;if(api&&api.reset()){$('vuStatus').textContent='Efeito original restaurado.';$('vyntraUltimate').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});}return}if(b.dataset.goto){go(b.dataset.goto);return}if(b.dataset.del){const {del,id}=b.dataset;if(confirm('Excluir este registro?')){data[del]=data[del].filter(x=>String(x.id)!==id);save('Registro excluído.')}return}if(b.dataset.toggle){const x=data[b.dataset.toggle].find(y=>String(y.id)===b.dataset.id);if(x){x.done=!x.done;save(x.done?'Tarefa concluída.':'Tarefa reaberta.')}return}if(b.dataset.printRecord){const x=data[b.dataset.printRecord].find(y=>String(y.id)===b.dataset.id);if(x){const lines=Object.entries(x).filter(([k,v])=>k!=='id'&&k!=='createdAt'&&v!==''&&v!==undefined).map(([k,v])=>`<p><b>${esc(k)}:</b> ${esc(v)}</p>`).join('');print(b.dataset.printRecord==='proposals'?'Proposta comercial VŸNTRA':'Documento-base de contratação VŸNTRA',lines)}return}if(b.dataset.edit){const kind=b.dataset.edit,x=data[kind].find(y=>String(y.id)===b.dataset.id),sc=schemas[kind];if(!x)return;const answers=[];for(const f of sc.fields){const current=f[2]==='platforms'?(Array.isArray(x[f[0]])?x[f[0]].join(', '):String(x[f[0]]||'')):x[f[0]]??'';const val=prompt(f[1]+(f[2]==='platforms'?' (separe por vírgulas)':''),current);if(val===null)return;answers.push([f[0],f[2]==='platforms'?val.split(',').map(v=>v.trim()).filter(Boolean):val])}answers.forEach(([k,v])=>x[k]=v);save('Registro atualizado.');return}if(b.hasAttribute('data-calc')){const gross=+$('vuGross').value||0,cost=+$('vuCosts').value||0,commission=Math.min(100,Math.max(0,+$('vuCommission').value||0));$('vuNet').value=money(gross-cost-gross*commission/100);return}if(b.dataset.caption!==undefined){const subject=$('vuCaptionSubject').value.trim()||'uma nova experiência',type=$('vuCaptionType').value;const templates={'Announcement':`Uma nova etapa está chegando. ${subject}.\n\nPrepare-se para viver a experiência VŸNTRA.\n\n#VYNTRA #ElectronicMusic #ComingSoon`,'New music':`Novo capítulo sonoro: ${subject}.\n\nUma jornada de melodias, grooves e atmosferas feita para a pista. Em breve.\n\n#VYNTRA #NewMusic #MelodicHouse`,'Booking':`VŸNTRA disponível para eventos, clubs e festivais.\n\n${subject}. Para booking e informações, entre em contato.\n\n#VYNTRA #Booking #DJ`,'Event recap':`Que energia! ${subject}.\n\nObrigado a todos que fizeram parte dessa experiência. Até a próxima pista.\n\n#VYNTRA #Dancefloor`,'Studio update':`Dentro do estúdio, novas ideias ganham forma. ${subject}.\n\nEm construção. Em breve, na pista.\n\n#VYNTRA #StudioSession`};$('vuCaptionOutput').value=templates[type];return}if(b.dataset.prompt!==undefined){$('vuPromptOutput').value=`VŸNTRA · MUSIC PRODUCTION BRIEF\nStyle: ${$('vuStyle').value}\nTempo: ${$('vuBpm').value} BPM\nTarget duration: ${$('vuDuration').value}\nMood: ${$('vuMood').value}\n\nCreate a complete original electronic track with a clear intro, progressive arrangement, breakdown, build-up, impactful drop, second development, outro and DJ-friendly transitions. Define drums, bass, harmonic layers, lead motifs, transitions, automation and mix priorities. Keep all musical elements original and organize the session for Ableton Live 12 Suite.`;return}if(b.dataset.copy){const el=$(b.dataset.copy);el.select();navigator.clipboard?.writeText(el.value).then(()=>$('vuStatus').textContent='Texto copiado.').catch(()=>{$('vuStatus').textContent='Selecione e copie o texto manualmente.'});return}if(b.hasAttribute('data-backup')){download('VYNTRA_ULTIMATE_ADMIN_BACKUP_'+new Date().toISOString().slice(0,10)+'.json',new Blob([JSON.stringify({format:'VYNTRA_ULTIMATE_ADMIN_BACKUP',version:'9.0',exportedAt:new Date().toISOString(),data,audit,analytics:(()=>{try{return JSON.parse(localStorage.getItem('vyntra_presskit_analytics_v1')||'{}')}catch(e){return {}}})()},null,2)],{type:'application/json'}));log('BACKUP','Backup completo exportado');return}if(b.dataset.csv!==undefined){const rows=[['Data','Tipo','Descrição','Categoria','Valor','Status'],...data.finance.map(x=>[x.date,x.type,x.desc,x.category,x.amount,x.status])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');download('VYNTRA_RELATORIO_FINANCEIRO.csv',new Blob([csv],{type:'text/csv;charset=utf-8'}));return}if(b.dataset.print){const rows=data.finance.map(x=>`<tr><td>${esc(x.date)}</td><td>${esc(x.type)}</td><td>${esc(x.desc)}</td><td>${money(x.amount)}</td><td>${esc(x.status)}</td></tr>`).join('');const body=b.dataset.print==='finance'?`<table><tr><th>Data</th><th>Tipo</th><th>Descrição</th><th>Valor</th><th>Status</th></tr>${rows}</table>`:`<p>Contatos: ${data.contacts.length} · Propostas: ${data.proposals.length} · Shows: ${data.gigs.length} · Tarefas: ${data.tasks.length}</p><p>Receitas: ${money(data.finance.filter(x=>x.type==='Receita').reduce((a,x)=>a+(+x.amount||0),0))}</p><p>Despesas: ${money(data.finance.filter(x=>x.type==='Despesa').reduce((a,x)=>a+(+x.amount||0),0))}</p>`;print('VŸNTRA · '+(b.dataset.print==='finance'?'Relatório financeiro':'Resumo executivo'),body);return}if(b.dataset.auto){const items=b.dataset.auto==='weekly'?['Revisar agenda e disponibilidade','Atualizar contatos e follow-ups','Conferir propostas em aberto','Revisar entradas e despesas','Planejar conteúdo da semana']:['Finalizar composição','Concluir arranjo e sound design','Revisar mixagem','Preparar master e capa','Organizar distribuição','Planejar campanha de lançamento'];items.forEach(title=>data.tasks.push({id:uid(),title,due:'',priority:'Média',category:b.dataset.auto==='weekly'?'Rotina':'Lançamento',details:'Checklist criado pelo VŸNTRA Admin 8.3',done:false}));save('Checklist criado com '+items.length+' tarefas.');return}if(b.hasAttribute('data-diagnose')){$('vuStatus').textContent='Diagnóstico concluído: interface carregada; armazenamento local testado; backup disponível. Revise espaço livre e mantenha cópias externas.';return}});
 $('vuContent').addEventListener('change',async e=>{if(e.target.id!=='vuRestore')return;const file=e.target.files?.[0];if(!file)return;try{const x=JSON.parse(await file.text()),incoming=x.data||x;if(!incoming||typeof incoming!=='object'||!Array.isArray(incoming.events)||!Array.isArray(incoming.tasks)&&incoming.tasks!==undefined)throw Error('Formato inválido');if(!confirm('A restauração substituirá os dados administrativos atuais. Continuar?'))return;data={...structuredClone(defaults),...incoming};if(Array.isArray(x.audit))audit=x.audit;if(x.analytics)localStorage.setItem('vyntra_presskit_analytics_v1',JSON.stringify(x.analytics));save('Backup restaurado com sucesso.');}catch(err){$('vuStatus').textContent='Não foi possível restaurar: arquivo inválido ou incompatível.'}e.target.value=''});
 read();syncPublic();
+
+function filterMotionCards(){
+const q=($('vuMotionSearch')?.value||'').trim().toLowerCase();
+const c=$('vuMotionCategory')?.value||'';
+const tier=$('vuMotionTier')?.value||'';
+let visible=0;
+$('vuContent').querySelectorAll('[data-motion-card]').forEach(card=>{
+ const hide=!!((q&&!card.dataset.name.includes(q))||(c&&card.dataset.category!==c)||(tier==='premium'&&card.dataset.premium!=='true')||(tier==='standard'&&card.dataset.premium==='true'));
+ card.hidden=hide;if(!hide)visible++;
+});
+const count=$('vuMotionResultCount');if(count)count.textContent=`Exibindo ${visible.toLocaleString('pt-BR')} de ${libCountMotion().toLocaleString('pt-BR')} efeitos · ★ 100 Premium`;
+}
+function libCountMotion(){return window.VYNTRA_MOTION_CONTROL?.effects?.length||1000}
+$('vuContent').addEventListener('input',e=>{if(e.target.id==='vuMotionSearch')filterMotionCards()});
+$('vuContent').addEventListener('change',e=>{
+ if(e.target.id==='vuMotionCategory'||e.target.id==='vuMotionTier'){filterMotionCards();return}
+ if(e.target.id==='vuMotionRandom'){const api=window.VYNTRA_MOTION_CONTROL;if(api){const result=api.setRandom(e.target.checked);$('vuStatus').textContent=result?'Modo aleatório atualizado.':'Desbloqueie o painel administrativo para alterar os efeitos.';}}
+});
 })();
+
 </script>
 <!-- END VŸNTRA ULTIMATE ADMIN 9.0 -->
 <style id="vyntra-admin-auth-style">
@@ -3196,27 +3495,71 @@ read();syncPublic();
 #vyntraAdminAuth .auth-error{min-height:18px;color:#ff9b86;font-size:12px;margin-top:12px}
 #vyntraAdminAuth .auth-foot{font-size:10px;color:#8e8373;margin-top:18px}
 </style>
-<script id="vyntra-admin-password-gate">
-(()=>{'use strict';
-const modal=document.getElementById('vyntraUltimate'),launch=document.getElementById('vyntraUltimateLaunch'),layout=modal?.querySelector('.vu-layout');
+<script id="vyntra-admin-password-gate">(()=>{'use strict';
+const modal=document.getElementById('vyntraUltimate');
+const launch=document.getElementById('vyntraUltimateLaunch');
+const layout=modal?.querySelector('.vu-layout');
 if(!modal||!launch||!layout)return;
 const PASS_KEY='vyntra_admin_password_v1';
-const SHARED_SALT='ea71625b88a0a1ff2173c6ae701a7e11';
-const SHARED_HASH='daae1869fb5dd60d1107eef4d4041e827c8f9035ebffc878fb0180bdb26fc902';
 let unlocked=false,working=false;
+window.__VYNTRA_ADMIN_UNLOCKED=false;
 const enc=new TextEncoder();
-function bytesToHex(bytes){return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')}
-async function derive(password,saltHex){if(!crypto?.subtle)throw new Error('Este navegador não oferece o recurso de segurança necessário. Atualize o Chrome ou Edge.');const salt=new Uint8Array(saltHex.match(/.{2}/g).map(x=>parseInt(x,16)));const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:210000,hash:'SHA-256'},key,256);return bytesToHex(bits)}
-function lock(){unlocked=false;layout.style.display='none';showAuth()}
-function showAuth(){let gate=document.getElementById('vyntraAdminAuth');if(!gate){gate=document.createElement('div');gate.id='vyntraAdminAuth';modal.append(gate)}gate.innerHTML=`<div class="auth-card"><div class="auth-mark">VŸNTRA</div><h2>Acesso administrativo</h2><p>Área privada. Digite sua senha para acessar os dados e controles do painel.</p><form id="vyntraAdminAuthForm" autocomplete="off"><input id="vyntraAdminPassword" type="password" minlength="8" placeholder="Senha de administrador" autocomplete="new-password" required><button type="submit">DESBLOQUEAR PAINEL</button></form><div class="auth-error" id="vyntraAdminAuthError" role="alert"></div><div class="auth-foot">A senha é validada localmente neste arquivo. Não compartilhe o arquivo com terceiros.</div></div>`;
-const form=gate.querySelector('form');form.addEventListener('submit',async e=>{e.preventDefault();if(working)return;working=true;const pass=gate.querySelector('#vyntraAdminPassword').value,error=gate.querySelector('#vyntraAdminAuthError');try{const hash=await derive(pass,SHARED_SALT);if(hash!==SHARED_HASH)throw new Error('Senha incorreta. Tente novamente.');localStorage.setItem(PASS_KEY,JSON.stringify({salt:SHARED_SALT,hash:SHARED_HASH,createdAt:new Date().toISOString(),version:2}));unlocked=true;gate.remove();layout.style.display='grid';}catch(err){error.textContent=err.message||'Não foi possível validar a senha.';const field=gate.querySelector('#vyntraAdminPassword');field.value='';field.focus()}finally{working=false}});setTimeout(()=>gate.querySelector('#vyntraAdminPassword')?.focus(),50)}
+function hex(bytes){return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')}
+function randomSalt(){const a=new Uint8Array(16);crypto.getRandomValues(a);return hex(a)}
+async function derive(password,saltHex){
+  if(!window.crypto?.subtle)throw new Error('Atualize o Chrome ou Edge para ativar a validação local da senha.');
+  const salt=new Uint8Array(saltHex.match(/.{2}/g).map(x=>parseInt(x,16)));
+  const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
+  return hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:210000,hash:'SHA-256'},key,256));
+}
+function readRecord(){try{const raw=localStorage.getItem(PASS_KEY);return raw?JSON.parse(raw):null}catch(_){return null}}
+function lock(){unlocked=false;window.__VYNTRA_ADMIN_UNLOCKED=false;layout.style.display='none';showAuth()}
+function showAuth(){
+  let gate=document.getElementById('vyntraAdminAuth');
+  if(!gate){gate=document.createElement('div');gate.id='vyntraAdminAuth';modal.append(gate)}
+  const saved=readRecord();
+  const first=!saved||!saved.salt||!saved.hash;
+  gate.innerHTML=`<div class="auth-card"><div class="auth-mark">VŸNTRA</div>
+    <h2>${first?'Criar senha de administrador':'Acesso administrativo'}</h2>
+    <p>${first?'Primeiro acesso: crie uma senha pessoal com pelo menos 8 caracteres. Ela ficará salva somente neste navegador.':'Área privada. Digite sua senha para acessar os controles do presskit.'}</p>
+    <form id="vyntraAdminAuthForm" autocomplete="off">
+      <input id="vyntraAdminPassword" type="password" minlength="8" placeholder="${first?'Criar senha (mínimo 8 caracteres)':'Senha de administrador'}" autocomplete="${first?'new-password':'current-password'}" required>
+      ${first?'<input id="vyntraAdminPasswordConfirm" type="password" minlength="8" placeholder="Confirmar senha" autocomplete="new-password" required>':''}
+      <button type="submit">${first?'CRIAR SENHA E ENTRAR':'DESBLOQUEAR PAINEL'}</button>
+    </form>
+    <div class="auth-error" id="vyntraAdminAuthError" role="alert" aria-live="polite"></div>
+    <div class="auth-foot">Proteção local deste arquivo e navegador. Para controle multiusuário ou proteção do conteúdo publicado, é necessário autenticação em servidor.</div>
+  </div>`;
+  const form=gate.querySelector('form');
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();if(working)return;working=true;
+    const pass=gate.querySelector('#vyntraAdminPassword').value;
+    const error=gate.querySelector('#vyntraAdminAuthError');
+    try{
+      if(first){
+        const confirm=gate.querySelector('#vyntraAdminPasswordConfirm').value;
+        if(pass.length<8)throw new Error('Use uma senha com pelo menos 8 caracteres.');
+        if(pass!==confirm)throw new Error('As senhas não coincidem.');
+        const salt=randomSalt(),hash=await derive(pass,salt);
+        localStorage.setItem(PASS_KEY,JSON.stringify({salt,hash,createdAt:new Date().toISOString(),version:3}));
+      }else{
+        const hash=await derive(pass,saved.salt);
+        if(hash!==saved.hash)throw new Error('Senha incorreta. Tente novamente.');
+        // Migrate older locally saved records without changing the user's password.
+        if(saved.version!==3){saved.version=3;saved.migratedAt=new Date().toISOString();localStorage.setItem(PASS_KEY,JSON.stringify(saved));}
+      }
+      unlocked=true;window.__VYNTRA_ADMIN_UNLOCKED=true;gate.remove();layout.style.display='grid';
+    }catch(err){error.textContent=err?.message||'Não foi possível validar a senha.';const field=gate.querySelector('#vyntraAdminPassword');if(field){field.value='';field.focus()}}
+    finally{working=false}
+  });
+  setTimeout(()=>gate.querySelector('#vyntraAdminPassword')?.focus(),60);
+}
 launch.addEventListener('click',()=>{if(!unlocked){layout.style.display='none';showAuth()}},true);
-document.getElementById('vuClose')?.addEventListener('click',()=>{lock()},true);
+document.getElementById('vuClose')?.addEventListener('click',()=>lock(),true);
 modal.addEventListener('click',e=>{if(e.target===modal)lock()},true);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))lock()},true);
 layout.style.display='none';
-})();
-</script>
+})();</script>
 
 
 <style id="vyntra-81-addon">#vyntraUltimate .vu-nav-btn{display:block;width:100%;text-align:left;padding:11px 13px;margin:4px 0;border:1px solid #b18a4b55;border-radius:8px;background:#17130d;color:#e9d2a8;font:600 11px inherit;cursor:pointer}#vyntraUltimate .vu-nav-btn.active{background:#b18a4b;color:#17130d}#vyntraUltimate #vuContent label{display:grid;gap:6px;font-size:11px;color:#cbbda7}#vyntraUltimate #vuContent input,#vyntraUltimate #vuContent textarea,#vyntraUltimate #vuContent select{background:#090807;color:#eee;border:1px solid #ffffff30;border-radius:7px;padding:10px;min-width:0}#vyntraUltimate #vuContent .vu-formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#vyntraUltimate #vuContent .vu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}#vyntraUltimate #vuContent .vu-card{background:#16120d;border:1px solid #b18a4b44;border-radius:9px;padding:13px;color:#ead8b7}#vyntraUltimate #vuContent .vu-card strong{display:block;font-size:22px;margin-top:8px}#vyntraUltimate #vuContent .vu-card p{font-size:11px;color:#b9aa91}#vyntraUltimate #vuContent .vu-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}#vyntraUltimate #vuContent .vu-panel{margin:12px 0}@media(max-width:700px){#vyntraUltimate #vuContent .vu-grid,#vyntraUltimate #vuContent .vu-formgrid{grid-template-columns:1fr}}</style>
@@ -3587,5 +3930,438 @@ load();bind();openDB().catch(()=>{});
   }
 })();
 </script>
+
+<script id="vyntra-interactive-particles">
+(() => {
+  const wrap = document.querySelector('.hero-logo-wrap');
+  const logo = document.getElementById('heroLogo');
+  if (!wrap || !logo || !window.requestAnimationFrame) return;
+
+  const baseEffects = [
+    ['repel','Repulsão','Partículas'],['magnet','Atração magnética','Partículas'],['swirl','Redemoinho','Partículas'],['flow','Fluxo fluido','Partículas'],['pulse','Pulso de energia','Partículas'],
+    ['burst','Explosão radial','Partículas'],['dots','Pontos de luz','Partículas'],['pixels','Pixel quadrado','Digital'],['dash','Traços cinéticos','Partículas'],['glitter','Glitter dourado','Luz & energia'],
+    ['sparks','Faíscas elétricas','Luz & energia'],['rain','Chuva luminosa','Atmosféricos'],['snow','Neve digital','Atmosféricos'],['cosmic','Poeira cósmica','Atmosféricos'],['comets','Cometas','Luz & energia'],
+    ['constellation','Constelação','Atmosféricos'],['orbit','Órbita orbital','Partículas'],['shockwave','Anéis de choque','Luz & energia'],['scanner','Scanner laser','Digital'],['glitch','Glitch digital','Digital'],
+    ['matrix','Código Matrix','Digital'],['embers','Brasas ascendentes','Atmosféricos'],['aurora','Aurora boreal','Luz & energia'],['neon','Neon glow','Luz & energia'],['rgb','Separação RGB','Digital'],
+    ['holo','Holograma 3D','3D & fluido'],['liquid','Ondulação líquida','3D & fluido'],['stars','Estrelas cintilantes','Atmosféricos'],['sound','Ondas sonoras','3D & fluido'],['dissolve','Dissolver e reconstruir','Partículas'],['lens','Lente gravitacional','3D & fluido']
+  ];
+  // 70 extra looks: ten motion families, each with seven carefully graded cinematic palettes.
+  const variantFamilies = [
+    ['repel','Repulsão magnética','Partículas'],['magnet','Atração magnética','Partículas'],['swirl','Redemoinho orbital','Partículas'],['flow','Fluxo fluido','Partículas'],['pulse','Pulso de energia','Luz & energia'],
+    ['burst','Explosão radial','Luz & energia'],['dots','Pontos de luz','Atmosféricos'],['glitter','Glitter luminoso','Luz & energia'],['orbit','Órbita cósmica','3D & fluido'],['neon','Neon luminoso','Luz & energia']
+  ];
+  const colorLooks = [
+    ['solar','Solar Gold','sepia(.72) saturate(1.35) brightness(1.12)'],
+    ['arctic','Arctic Ice','hue-rotate(165deg) saturate(1.35) brightness(1.12)'],
+    ['ultraviolet','Ultra Violet','hue-rotate(220deg) saturate(1.7) brightness(1.08)'],
+    ['emerald','Emerald Pulse','hue-rotate(95deg) saturate(1.45) brightness(1.08)'],
+    ['rose','Rose Gold','sepia(.35) hue-rotate(315deg) saturate(1.45) brightness(1.08)'],
+    ['crimson','Crimson Heat','hue-rotate(325deg) saturate(1.8) contrast(1.08)'],
+    ['mono','Silver Chrome','grayscale(1) contrast(1.25) brightness(1.15)']
+  ];
+  const variantEffects = variantFamilies.flatMap(family=>colorLooks.map(look=>[
+    `${family[0]}-${look[0]}`,`${look[1]} · ${family[1]}`,family[2],family[0],look[2]
+  ])).slice(0,69);
+
+  // 50 presets infernais: cada entrada tem paleta/ritmo próprios e reage ao ponteiro.
+  const fireEffects = [
+    ['magma-core','Núcleo de magma','Lava & magma','fire','sepia(.95) saturate(2.4) hue-rotate(-8deg) brightness(1.16) contrast(1.12)',0],
+    ['lava-veins','Veios de lava viva','Lava & magma','fire','sepia(.82) saturate(2.65) hue-rotate(4deg) brightness(1.12)',1],
+    ['molten-metal','Metal incandescente','Lava & magma','fire','sepia(.72) saturate(2.2) hue-rotate(-18deg) brightness(1.18) contrast(1.18)',2],
+    ['volcanic-fissures','Fissuras vulcânicas','Lava & magma','fire','sepia(.9) saturate(2.8) hue-rotate(-28deg) brightness(1.1)',3],
+    ['burning-marble','Mármore em combustão','Lava & magma','fire','sepia(.68) saturate(2.2) hue-rotate(12deg) brightness(1.22)',4],
+    ['molten-river','Rio de lava','Lava & magma','fire','sepia(.98) saturate(2.6) hue-rotate(-14deg) brightness(1.2)',5],
+    ['lava-drips','Gotas de lava','Lava & magma','fire','sepia(.82) saturate(2.15) hue-rotate(9deg) brightness(1.25)',6],
+    ['inner-ember','Brasa sob a superfície','Lava & magma','fire','sepia(1) saturate(2.9) hue-rotate(-4deg) brightness(1.05)',7],
+    ['furnace-breath','Sopro de fornalha','Lava & magma','fire','sepia(.9) saturate(2.4) hue-rotate(-20deg) brightness(1.2)',8],
+    ['controlled-eruption','Erupção controlada','Lava & magma','fire','sepia(.75) saturate(2.6) hue-rotate(16deg) brightness(1.15)',9],
+    ['embers-rise','Brasas ascendentes','Brasas & faíscas','fire','sepia(.95) saturate(2.4) hue-rotate(-8deg) brightness(1.16) contrast(1.12)',10],
+    ['ember-trail','Rastro de brasas','Brasas & faíscas','fire','sepia(.82) saturate(2.65) hue-rotate(4deg) brightness(1.12)',11],
+    ['ember-rain','Chuva de brasas','Brasas & faíscas','fire','sepia(.72) saturate(2.2) hue-rotate(-18deg) brightness(1.18) contrast(1.18)',12],
+    ['firefly-sparks','Fagulhas luminosas','Brasas & faíscas','fire','sepia(.9) saturate(2.8) hue-rotate(-28deg) brightness(1.1)',13],
+    ['spark-shower','Cascata de faíscas','Brasas & faíscas','fire','sepia(.68) saturate(2.2) hue-rotate(12deg) brightness(1.22)',14],
+    ['cinder-swirl','Espiral de cinzas','Brasas & faíscas','fire','sepia(.98) saturate(2.6) hue-rotate(-14deg) brightness(1.2)',15],
+    ['ash-whirl','Redemoinho de cinzas','Brasas & faíscas','fire','sepia(.82) saturate(2.15) hue-rotate(9deg) brightness(1.25)',16],
+    ['golden-cinders','Cinzas douradas','Brasas & faíscas','fire','sepia(1) saturate(2.9) hue-rotate(-4deg) brightness(1.05)',17],
+    ['hot-comets','Cometas flamejantes','Brasas & faíscas','fire','sepia(.9) saturate(2.4) hue-rotate(-20deg) brightness(1.2)',18],
+    ['spark-constellation','Constelação de centelhas','Brasas & faíscas','fire','sepia(.75) saturate(2.6) hue-rotate(16deg) brightness(1.15)',19],
+    ['hover-ignite','Acender ao passar o mouse','Interação & cursor','fire','sepia(.95) saturate(2.4) hue-rotate(-8deg) brightness(1.16) contrast(1.12)',20],
+    ['cursor-flare','Clarão que segue o cursor','Interação & cursor','fire','sepia(.82) saturate(2.65) hue-rotate(4deg) brightness(1.12)',21],
+    ['touch-ignition','Ignição por toque','Interação & cursor','fire','sepia(.72) saturate(2.2) hue-rotate(-18deg) brightness(1.18) contrast(1.18)',22],
+    ['magnetic-embers','Brasas magnéticas','Interação & cursor','fire','sepia(.9) saturate(2.8) hue-rotate(-28deg) brightness(1.1)',23],
+    ['flame-follow','Chama que persegue o ponteiro','Interação & cursor','fire','sepia(.68) saturate(2.2) hue-rotate(12deg) brightness(1.22)',24],
+    ['mouse-fire-burst','Explosão ao encostar','Interação & cursor','fire','sepia(.98) saturate(2.6) hue-rotate(-14deg) brightness(1.2)',25],
+    ['heatwave-touch','Ondas de calor ao toque','Interação & cursor','fire','sepia(.82) saturate(2.15) hue-rotate(9deg) brightness(1.25)',26],
+    ['ember-ripple','Ondulação de brasas','Interação & cursor','fire','sepia(1) saturate(2.9) hue-rotate(-4deg) brightness(1.05)',27],
+    ['ignition-ring','Anel de ignição','Interação & cursor','fire','sepia(.9) saturate(2.4) hue-rotate(-20deg) brightness(1.2)',28],
+    ['hover-phoenix','Fênix no hover','Interação & cursor','fire','sepia(.75) saturate(2.6) hue-rotate(16deg) brightness(1.15)',29],
+    ['inferno-pulse','Pulso infernal','Energia & explosões','fire','sepia(.95) saturate(2.4) hue-rotate(-8deg) brightness(1.16) contrast(1.12)',30],
+    ['flame-wave','Onda de chamas','Energia & explosões','fire','sepia(.82) saturate(2.65) hue-rotate(4deg) brightness(1.12)',31],
+    ['crown-of-fire','Coroa de fogo','Energia & explosões','fire','sepia(.72) saturate(2.2) hue-rotate(-18deg) brightness(1.18) contrast(1.18)',32],
+    ['phoenix-ascent','Ascensão da fênix','Energia & explosões','fire','sepia(.9) saturate(2.8) hue-rotate(-28deg) brightness(1.1)',33],
+    ['solar-flare','Erupção solar','Energia & explosões','fire','sepia(.68) saturate(2.2) hue-rotate(12deg) brightness(1.22)',34],
+    ['nova-ignition','Nova de ignição','Energia & explosões','fire','sepia(.98) saturate(2.6) hue-rotate(-14deg) brightness(1.2)',35],
+    ['inferno-storm','Tempestade infernal','Energia & explosões','fire','sepia(.82) saturate(2.15) hue-rotate(9deg) brightness(1.25)',36],
+    ['burning-halo','Halo incandescente','Energia & explosões','fire','sepia(1) saturate(2.9) hue-rotate(-4deg) brightness(1.05)',37],
+    ['plasma-arcs','Arcos de plasma','Energia & explosões','fire','sepia(.9) saturate(2.4) hue-rotate(-20deg) brightness(1.2)',38],
+    ['firestorm','Redemoinho de fogo','Energia & explosões','fire','sepia(.75) saturate(2.6) hue-rotate(16deg) brightness(1.15)',39],
+    ['cinema-scorch','Revelação chamuscada','Cinemático & assinatura','fire','sepia(.95) saturate(2.4) hue-rotate(-8deg) brightness(1.16) contrast(1.12)',40],
+    ['molten-chrome','Cromo derretido','Cinemático & assinatura','fire','sepia(.82) saturate(2.65) hue-rotate(4deg) brightness(1.12)',41],
+    ['obsidian-heat','Obsidiana quente','Cinemático & assinatura','fire','sepia(.72) saturate(2.2) hue-rotate(-18deg) brightness(1.18) contrast(1.18)',42],
+    ['gold-magma','Magma dourado','Cinemático & assinatura','fire','sepia(.9) saturate(2.8) hue-rotate(-28deg) brightness(1.1)',43],
+    ['crimson-lava','Lava carmesim','Cinemático & assinatura','fire','sepia(.68) saturate(2.2) hue-rotate(12deg) brightness(1.22)',44],
+    ['volcanic-glitch','Glitch vulcânico','Cinemático & assinatura','fire','sepia(.98) saturate(2.6) hue-rotate(-14deg) brightness(1.2)',45],
+    ['ember-hologram','Holograma de brasas','Cinemático & assinatura','fire','sepia(.82) saturate(2.15) hue-rotate(9deg) brightness(1.25)',46],
+    ['heat-scanner','Scanner térmico','Cinemático & assinatura','fire','sepia(1) saturate(2.9) hue-rotate(-4deg) brightness(1.05)',47],
+    ['signature-ignition','Ignição da assinatura','Cinemático & assinatura','fire','sepia(.9) saturate(2.4) hue-rotate(-20deg) brightness(1.2)',48],
+    ['vyntra-inferno-reveal','VŸNTRA · Inferno Reveal','Cinemático & assinatura','fire','sepia(.75) saturate(2.6) hue-rotate(16deg) brightness(1.15)',49],
+  ];
+  // 850 additional Inferno variants: each of the 50 fire signatures receives 17 cinematic finishes.
+  // Together with the original 150 presets, the catalog contains exactly 1,000 unique effect IDs.
+  const infernoFinishes = [
+    ['inferno-gold','Inferno Gold','sepia(.98) saturate(2.9) hue-rotate(-8deg) brightness(1.18) contrast(1.12)'],
+    ['molten-copper','Molten Copper','sepia(.88) saturate(2.6) hue-rotate(-18deg) brightness(1.14) contrast(1.08)'],
+    ['lava-crimson','Lava Crimson','sepia(.72) saturate(2.9) hue-rotate(-38deg) brightness(1.08) contrast(1.18)'],
+    ['volcanic-amber','Volcanic Amber','sepia(1) saturate(2.3) hue-rotate(2deg) brightness(1.22)'],
+    ['obsidian-red','Obsidian Red','sepia(.6) saturate(2.7) hue-rotate(-48deg) brightness(.96) contrast(1.3)'],
+    ['phoenix-orange','Phoenix Orange','sepia(.86) saturate(3.2) hue-rotate(-12deg) brightness(1.25)'],
+    ['plasma-white','White Plasma','sepia(.5) saturate(2.2) hue-rotate(-5deg) brightness(1.42) contrast(1.25)'],
+    ['ember-bronze','Ember Bronze','sepia(.92) saturate(1.9) hue-rotate(-24deg) brightness(1.06)'],
+    ['solar-flare','Solar Flare','sepia(.75) saturate(3.5) hue-rotate(8deg) brightness(1.32)'],
+    ['ruby-heat','Ruby Heat','sepia(.45) saturate(3) hue-rotate(-62deg) brightness(1.04) contrast(1.2)'],
+    ['champagne-fire','Champagne Fire','sepia(.82) saturate(1.55) hue-rotate(4deg) brightness(1.3)'],
+    ['blue-flame','Blue Flame','sepia(.25) saturate(2.1) hue-rotate(155deg) brightness(1.12)'],
+    ['violet-plasma','Violet Plasma','sepia(.3) saturate(2.8) hue-rotate(225deg) brightness(1.08)'],
+    ['smoked-gold','Smoked Gold','sepia(.85) saturate(1.3) hue-rotate(-12deg) brightness(.9) contrast(1.35)'],
+    ['electric-amber','Electric Amber','sepia(.9) saturate(3.6) hue-rotate(-4deg) brightness(1.38)'],
+    ['dark-magma','Dark Magma','sepia(.95) saturate(2.2) hue-rotate(-22deg) brightness(.82) contrast(1.4)'],
+    ['cinematic-ember','Cinematic Ember','sepia(.78) saturate(2.45) hue-rotate(-15deg) brightness(1.08) contrast(1.22)']
+  ];
+  const infernoVariants = fireEffects.flatMap((base, baseIndex) => infernoFinishes.map((finish, finishIndex) => [
+    `${base[0]}-${finish[0]}`,
+    `${finish[1]} · ${base[1]}`,
+    'Inferno · ' + base[2],
+    base[3],
+    `${base[4] || 'none'} ${finish[2]}`.trim(),
+    base[5],
+    finishIndex === 0
+  ]));
+  const effects = [...baseEffects, ...variantEffects, ...fireEffects, ...infernoVariants];
+  const premiumIds = new Set([
+    ...fireEffects.map(effect => effect[0]),
+    ...fireEffects.map(effect => `${effect[0]}-${infernoFinishes[0][0]}`)
+  ]);
+  if (effects.length !== 1000) throw new Error(`Motion catalog expected 1000 effects; received ${effects.length}`);
+  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const canvas = document.createElement('canvas');
+  canvas.className = 'vyntra-particle-canvas';
+  canvas.setAttribute('aria-hidden','true');
+  wrap.appendChild(canvas);
+  const ctx = canvas.getContext('2d',{alpha:true});
+  if(!ctx){canvas.remove();return;}
+
+  // The public-facing chooser is intentionally omitted. Effect selection lives in the protected Admin panel.
+  const buttons=[];
+  const activeLabel={textContent:'EFEITO ATIVO · 001 / REPULSÃO'};
+
+  const MOTION_KEY='vyntra_motion_control_v1';
+  const embeddedDefault=document.querySelector('meta[name="vyntra-default-effect"]')?.content||'repel';
+  const readSettings=()=>{try{return {...{selectedEffect:embeddedDefault,randomEachVisit:false},...JSON.parse(localStorage.getItem(MOTION_KEY)||'{}')}}catch(_){return {selectedEffect:embeddedDefault,randomEachVisit:false}}};
+  const writeSettings=value=>{try{localStorage.setItem(MOTION_KEY,JSON.stringify(value));return true}catch(_){return false}};
+  let motionSettings=readSettings();
+  let activeEffectId='repel', mode='repel', fireStyle=0, particles=[], fireSparks=[], lastFireSpawn=0, dpr=1, width=0, height=0, raf=0, lastFrame=0, time=0;
+  let pointer={x:null,y:null}, shock={x:0,y:0,at:-1000}, lastPointer={x:null,y:null};
+  const MAX_PARTICLES=1900;
+  const TAU=Math.PI*2;
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const rand=(a,b)=>a+Math.random()*(b-a);
+  const colorFor=(r,g,b,a=1)=>`rgba(${r},${g},${b},${a})`;
+
+  function emitFire(x,y,count=7){
+    const family=Math.floor(fireStyle/10),variant=fireStyle%10;
+    const amount=Math.min(22,count+family*2);
+    for(let i=0;i<amount&&fireSparks.length<260;i++){
+      const a=rand(-Math.PI*.92,-Math.PI*.08),speed=rand(.45,2.45)*dpr*(.85+variant*.025);
+      fireSparks.push({x:x+rand(-5,5)*dpr,y:y+rand(-3,3)*dpr,vx:Math.cos(a)*speed+rand(-.45,.45),vy:Math.sin(a)*speed,life:rand(24,52),max:52,size:rand(1.1,3.1)*dpr,hue:rand(18,48),family});
+    }
+  }
+  function addInteraction(x,y){
+    pointer.x=x;pointer.y=y;
+    shock={x,y,at:time};
+    lastPointer={x,y};
+    if(mode==='fire')emitFire(x,y,fireStyle%4===0?15:8);
+    start();
+  }
+  function pointerAt(e){const r=wrap.getBoundingClientRect();addInteraction((e.clientX-r.left)*dpr,(e.clientY-r.top)*dpr)}
+  function clearPointer(){pointer.x=pointer.y=null;start()}
+
+  function build(){
+    const rect=wrap.getBoundingClientRect();
+    if(!rect.width||!rect.height||!logo.complete||!logo.naturalWidth)return;
+    dpr=Math.min(window.devicePixelRatio||1,1.5);
+    width=Math.max(1,Math.round(rect.width*dpr));height=Math.max(1,Math.round(rect.height*dpr));
+    canvas.width=width;canvas.height=height;
+    const source=document.createElement('canvas');source.width=width;source.height=height;
+    const sctx=source.getContext('2d',{willReadFrequently:true});
+    const scale=Math.min(width/logo.naturalWidth,height/logo.naturalHeight);
+    const w=logo.naturalWidth*scale,h=logo.naturalHeight*scale;
+    sctx.drawImage(logo,(width-w)/2,(height-h)/2,w,h);
+    const data=sctx.getImageData(0,0,width,height).data;
+    let step=Math.max(4,Math.round(5*dpr));
+    const collect=()=>{
+      const list=[];
+      for(let y=0;y<height;y+=step){for(let x=0;x<width;x+=step){
+        const k=(y*width+x)*4,a=data[k+3];if(a<125)continue;
+        list.push({x,y,ox:x,oy:y,vx:0,vy:0,px:x,py:y,phase:rand(0,TAU),speed:rand(.45,1.6),size:rand(1.0,2.2)*dpr,r:data[k],g:data[k+1],b:data[k+2],hue:rand(20,48)});
+      }}return list;
+    };
+    particles=collect();while(particles.length>MAX_PARTICLES){step+=1;particles=collect()}
+    pointer.x=pointer.y=null;wrap.classList.add('vyntra-particles-on');start();
+  }
+
+  function drawStar(x,y,r,alpha,color){ctx.save();ctx.globalAlpha=alpha;ctx.fillStyle=color;ctx.translate(x,y);ctx.beginPath();ctx.moveTo(0,-r);ctx.lineTo(r*.22,-r*.22);ctx.lineTo(r,0);ctx.lineTo(r*.22,r*.22);ctx.lineTo(0,r);ctx.lineTo(-r*.22,r*.22);ctx.lineTo(-r,0);ctx.lineTo(-r*.22,-r*.22);ctx.closePath();ctx.fill();ctx.restore()}
+
+  function frame(ts){
+    raf=0;if(document.hidden)return;
+    if(ts-lastFrame<28){raf=requestAnimationFrame(frame);return}lastFrame=ts;time+=.032;
+    const radius=112*dpr, force=1.0*dpr;
+    ctx.clearRect(0,0,width,height);
+    // Subtle mode-specific ambience, kept behind the logo particles.
+    if(mode==='aurora'){
+      const grad=ctx.createLinearGradient(0,0,width,height);grad.addColorStop(0,'rgba(45,220,177,.045)');grad.addColorStop(.48,'rgba(88,93,255,.055)');grad.addColorStop(1,'rgba(255,100,160,.035)');ctx.fillStyle=grad;ctx.fillRect(0,0,width,height);
+    }
+    if(mode==='scanner'){
+      const sy=((time*105*dpr)%(height+50*dpr))-25*dpr;ctx.fillStyle='rgba(255,76,45,.20)';ctx.fillRect(0,sy,width,1.4*dpr);ctx.fillStyle='rgba(255,106,63,.045)';ctx.fillRect(0,sy-12*dpr,width,24*dpr);
+    }
+    if(mode==='shockwave'&&time-shock.at<2.4){const rr=((time-shock.at)*210*dpr)%Math.max(width,height);ctx.beginPath();ctx.arc(shock.x,shock.y,rr,0,TAU);ctx.strokeStyle='rgba(255,173,105,.58)';ctx.lineWidth=1.4*dpr;ctx.stroke();}
+    if(mode==='sound'){
+      ctx.save();ctx.strokeStyle='rgba(229,187,131,.25)';ctx.lineWidth=.7*dpr;ctx.beginPath();
+      for(let x=0;x<width;x+=3*dpr){const amp=(.07+.06*Math.sin(x*.013+time*2))*height;const y=height*.5+Math.sin(x*.026-time*3)*amp;if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}ctx.stroke();ctx.restore();
+    }
+
+    // Update particle positions.
+    for(const p of particles){
+      const dx=pointer.x===null?0:pointer.x-p.x,dy=pointer.y===null?0:pointer.y-p.y,dist=Math.hypot(dx,dy);
+      let tx=p.ox,ty=p.oy;
+      const wave=Math.sin(time*1.8+p.phase),wave2=Math.cos(time*1.35+p.phase*.8);
+      if(mode==='fire'){
+        const family=Math.floor(fireStyle/10),variant=fireStyle%10;
+        const flicker=Math.sin(time*(2.8+family*.32)+p.phase*(1+variant*.025));
+        const heat=.45+.55*(.5+.5*flicker);
+        const lift=(1.2+family*.22+variant*.045)*dpr;
+        if(family===0){tx+=Math.sin(p.oy*.022+time*1.55+p.phase)*((2.5+variant*.22)*dpr);ty+=Math.sin(p.ox*.016-time*1.35+p.phase)*(2.2*dpr)}
+        else if(family===1){tx+=Math.sin(time*p.speed+p.phase)*(3.5+variant*.25)*dpr;ty-=lift*(.45+heat)}
+        else if(family===2&&pointer.x!==null&&dist<radius*1.35){const f=(1-dist/(radius*1.35));const a=Math.atan2(dy,dx);const sign=(variant%2===0?-1:1);p.vx+=Math.cos(a+sign*.45)*f*(.55+variant*.025)*dpr;p.vy+=Math.sin(a+sign*.45)*f*(.55+variant*.025)*dpr;tx+=Math.cos(a)*f*4*dpr;ty+=Math.sin(a)*f*4*dpr}
+        else if(family===3){const scale=1+(heat-.5)*(.014+variant*.0008);tx=width/2+(p.ox-width/2)*scale;ty=height/2+(p.oy-height/2)*scale;}
+        else {tx+=Math.sin(time*3.1+p.phase)*(1.5+variant*.16)*dpr;ty+=Math.cos(time*2.2+p.phase)*1.2*dpr;}
+        if(pointer.x!==null&&dist<radius){const f=(radius-dist)/radius;const a=Math.atan2(dy,dx);const strength=(family===2?1.6:.48)+variant*.035;p.vx-=Math.cos(a)*f*strength*dpr;p.vy-=Math.sin(a)*f*strength*dpr;}
+      }
+      if(mode==='flow'||mode==='liquid'){tx+=Math.sin(p.oy*.018+time*1.6+p.phase)*5*dpr;ty+=Math.cos(p.ox*.014+time*1.4+p.phase)*4*dpr}
+      if(mode==='pulse'){const sc=1+.018*Math.sin(time*2.2);tx=width/2+(p.ox-width/2)*sc;ty=height/2+(p.oy-height/2)*sc}
+      if(mode==='burst'&&time-shock.at<2.5){const t=Math.max(0,1-(time-shock.at)/2.5),a=Math.atan2(p.oy-shock.y,p.ox-shock.x);tx+=Math.cos(a)*t*42*dpr;ty+=Math.sin(a)*t*42*dpr}
+      if(mode==='orbit'||mode==='swirl'){const a=p.phase+time*(mode==='orbit'?.35:.7),r=(mode==='orbit'?2.4:4.5)*dpr;tx+=Math.cos(a)*r;ty+=Math.sin(a)*r}
+      if(mode==='embers'||mode==='rain'||mode==='snow'||mode==='cosmic'){tx+=Math.sin(time*p.speed+p.phase)*(mode==='cosmic'?10:4)*dpr;ty+=Math.sin(time*p.speed+p.phase)*(mode==='snow'?6:mode==='cosmic'?8:3)*dpr}
+      if(mode==='holo'){tx+=(p.oy-height/2)*.035*Math.sin(time);ty+=(p.ox-width/2)*.022*Math.cos(time*.8)}
+      if(mode==='lens'&&pointer.x!==null&&dist<radius*1.25){const f=(1-dist/(radius*1.25));tx=pointer.x+dx*(1+.34*f);ty=pointer.y+dy*(1+.34*f)}
+      if(mode==='dissolve'&&pointer.x!==null&&dist<radius*1.5){const f=(1-dist/(radius*1.5));tx+=Math.cos(p.phase+time*2)*f*32*dpr;ty+=Math.sin(p.phase+time*2)*f*32*dpr}
+      if(mode==='glitch'&&Math.sin(time*14+p.phase*5)>.993){tx+=rand(-13,13)*dpr;ty+=rand(-8,8)*dpr}
+      if(mode==='repel'&&dist<radius){const f=(radius-dist)/radius,a=Math.atan2(dy,dx);p.vx-=Math.cos(a)*f*force*2.2;p.vy-=Math.sin(a)*f*force*2.2}
+      if(mode==='magnet'&&dist<radius){const f=(radius-dist)/radius,a=Math.atan2(dy,dx);p.vx+=Math.cos(a)*f*force*1.1;p.vy+=Math.sin(a)*f*force*1.1}
+      if(mode==='swirl'&&dist<radius){const f=(radius-dist)/radius,a=Math.atan2(dy,dx)+Math.PI/2;p.vx+=Math.cos(a)*f*force*.65;p.vy+=Math.sin(a)*f*force*.65}
+      if(mode==='shockwave'&&time-shock.at<2.1){const d=Math.hypot(p.ox-shock.x,p.oy-shock.y),ring=(time-shock.at)*180*dpr;if(Math.abs(d-ring)<16*dpr){const a=Math.atan2(p.oy-shock.y,p.ox-shock.x);p.vx+=Math.cos(a)*.9*dpr;p.vy+=Math.sin(a)*.9*dpr}}
+      p.vx+=(tx-p.x)*.075;p.vy+=(ty-p.y)*.075;p.vx*=.83;p.vy*=.83;p.px=p.x;p.py=p.y;p.x+=p.vx;p.y+=p.vy;
+      if(mode==='embers')p.y-=.07*dpr*p.speed;
+      if(mode==='rain')p.y+=.06*dpr*p.speed;
+      if(mode==='snow')p.y+=.04*dpr*p.speed;
+      if(mode==='cosmic'){p.x+=Math.cos(p.phase+time*.15)*.08*dpr;p.y+=Math.sin(p.phase+time*.15)*.08*dpr}
+    }
+
+    // Draw effect variants.
+    const hueColor=(p,a=1)=>colorFor(p.r,p.g,p.b,a);
+    if(mode==='constellation'){
+      ctx.save();ctx.strokeStyle='rgba(229,187,131,.20)';ctx.lineWidth=.55*dpr;
+      const stride=Math.max(1,Math.floor(particles.length/450));
+      for(let i=0;i<particles.length;i+=stride){const a=particles[i];for(let j=i+stride;j<Math.min(i+stride*4,particles.length);j+=stride){const b=particles[j];if(Math.hypot(a.x-b.x,a.y-b.y)<22*dpr){ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}}ctx.restore();
+    }
+    ctx.save();ctx.globalCompositeOperation=(['neon','glitter','sparks','aurora','embers','comets','stars'].includes(mode))?'lighter':'source-over';
+    for(let i=0;i<particles.length;i++){
+      const p=particles[i],twinkle=.55+.45*Math.sin(time*3+p.phase),a=clamp(.68+.28*twinkle,0,1);
+      let color=hueColor(p,a),sz=p.size;
+      if(mode==='fire'){
+        const family=Math.floor(fireStyle/10),variant=fireStyle%10;
+        const heat=.5+.5*Math.sin(time*(3.2+family*.3)+p.phase*(1+variant*.018));
+        const palettes=[['#681707','#bd3214','#ff5728','#ff9a3d','#ffe0a0'],['#55200f','#a9431e','#f36d2e','#ffc06d','#fff0c8'],['#7a1c0b','#d83d15','#ff752d','#ffd08a','#fff5d9'],['#541007','#a92812','#e94b1e','#ff9c48','#ffe5a8'],['#30110d','#8f281a','#ed552b','#f3ae5a','#fff0cc']];
+        const pal=palettes[family%palettes.length];
+        color=heat>.82?pal[4]:heat>.62?pal[3]:heat>.38?pal[2]:heat>.18?pal[1]:pal[0];
+        sz*=.84+heat*.68+(variant%3)*.055;
+        ctx.save();ctx.globalAlpha=.7+.3*heat;ctx.shadowColor=pal[3];ctx.shadowBlur=(5+family*1.1+heat*7)*dpr;ctx.fillStyle=color;
+        const shape=(variant+family)%5;
+        if(shape===0){ctx.beginPath();ctx.arc(p.x,p.y,sz*.72,0,TAU);ctx.fill()}
+        else if(shape===1){ctx.fillRect(p.x-sz*.38,p.y-sz*.7,sz*.76,sz*1.45)}
+        else if(shape===2){ctx.beginPath();ctx.ellipse(p.x,p.y,sz*.55,sz*1.35,p.phase+time*.3,0,TAU);ctx.fill()}
+        else if(shape===3){ctx.beginPath();ctx.moveTo(p.x,p.y-sz);ctx.lineTo(p.x+sz*.38,p.y);ctx.lineTo(p.x,p.y+sz);ctx.lineTo(p.x-sz*.38,p.y);ctx.closePath();ctx.fill()}
+        else {ctx.fillRect(p.x-sz*.8,p.y-sz*.16,sz*1.6,sz*.32)}
+        ctx.restore();
+      }else if(mode==='dots'||mode==='snow'||mode==='cosmic'||mode==='embers'||mode==='aurora'){
+        ctx.beginPath();ctx.fillStyle=mode==='embers'?'rgba(255,128,55,.9)':mode==='snow'?'rgba(235,245,255,.8)':mode==='aurora'?`hsla(${155+30*Math.sin(time+p.phase)},85%,75%,.85)`:color;ctx.arc(p.x,p.y,sz*(mode==='stars'?twinkle:1),0,TAU);ctx.fill();
+      }else if(mode==='pixels'||mode==='matrix'){
+        ctx.fillStyle=mode==='matrix'?'rgba(155,255,190,.8)':color;
+        if(mode==='matrix'){ctx.font=`${Math.max(5,sz*3)}px monospace`;ctx.fillText(['0','1','+','×','·'][i%5],p.x,p.y)}else ctx.fillRect(p.x-sz/2,p.y-sz/2,sz*1.25,sz*1.25);
+      }else if(mode==='glitter'||mode==='sparks'||mode==='stars'){
+        drawStar(p.x,p.y,sz*(mode==='sparks'?2.8:2.1)*twinkle,a,mode==='sparks'?'#ff9b58':mode==='glitter'?'#ffe1a5':'#fff2cf');
+        if(mode==='sparks'&&i%5===0){ctx.strokeStyle='rgba(255,147,83,.55)';ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x+Math.cos(p.phase)*10*dpr,p.y+Math.sin(p.phase)*10*dpr);ctx.stroke()}
+      }else if(mode==='dash'||mode==='comets'||mode==='rain'){
+        ctx.strokeStyle=mode==='rain'?'rgba(190,220,255,.65)':mode==='comets'?'rgba(255,199,130,.72)':color;ctx.lineWidth=mode==='comets'?1.3*dpr:Math.max(.7,sz*.5);ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-(mode==='rain'?1:Math.cos(p.phase+time))*sz*(mode==='comets'?7:2),p.y+(mode==='rain'?sz*4:Math.sin(p.phase+time)*sz*2));ctx.stroke();
+      }else if(mode==='glitch'){
+        ctx.fillStyle='rgba(255,60,70,.55)';ctx.fillRect(p.x-2*dpr,p.y,sz*2,sz);ctx.fillStyle='rgba(75,220,255,.5)';ctx.fillRect(p.x+2*dpr,p.y,sz*2,sz);ctx.fillStyle=color;ctx.fillRect(p.x-sz/2,p.y-sz/2,sz,sz);
+      }else if(mode==='rgb'){
+        ctx.fillStyle='rgba(255,55,85,.58)';ctx.fillRect(p.x-2*dpr,p.y,sz,sz);ctx.fillStyle='rgba(45,220,255,.58)';ctx.fillRect(p.x+2*dpr,p.y,sz,sz);ctx.fillStyle='rgba(255,255,255,.78)';ctx.fillRect(p.x,p.y,sz*.7,sz*.7);
+      }else if(mode==='neon'||mode==='holo'){
+        ctx.shadowColor=mode==='neon'?'#ff9d54':'#75dfff';ctx.shadowBlur=(mode==='neon'?9:6)*dpr;ctx.fillStyle=mode==='holo'?'rgba(160,226,255,.9)':'rgba(255,188,125,.92)';ctx.beginPath();ctx.arc(p.x,p.y,sz*.65,0,TAU);ctx.fill();ctx.shadowBlur=0;
+      }else if(mode==='scanner'){
+        ctx.fillStyle='rgba(255,170,120,.8)';ctx.fillRect(p.x,p.y,sz,sz);
+      }else if(mode==='sound'){
+        ctx.fillStyle='rgba(238,195,135,.85)';ctx.fillRect(p.x,p.y,sz,sz*1.6);
+      }else if(mode==='shockwave'){
+        ctx.fillStyle='rgba(255,211,155,.86)';ctx.beginPath();ctx.arc(p.x,p.y,sz*.7,0,TAU);ctx.fill();
+      }else if(mode==='pulse'||mode==='burst'||mode==='flow'||mode==='liquid'||mode==='orbit'||mode==='swirl'||mode==='repel'||mode==='magnet'||mode==='dissolve'){
+        ctx.fillStyle=color;ctx.fillRect(p.x-sz/2,p.y-sz/2,sz,sz);
+      }else{
+        ctx.fillStyle=color;ctx.beginPath();ctx.arc(p.x,p.y,sz*.65,0,TAU);ctx.fill();
+      }
+    }
+    ctx.restore();
+    if(mode==='fire'){
+      const family=Math.floor(fireStyle/10),variant=fireStyle%10;
+      if(pointer.x!==null){
+        const r=radius*(.8+variant*.025),g=ctx.createRadialGradient(pointer.x,pointer.y,1,pointer.x,pointer.y,r);
+        g.addColorStop(0,'rgba(255,205,115,.25)');g.addColorStop(.32,'rgba(255,91,28,.16)');g.addColorStop(1,'rgba(145,20,5,0)');
+        ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=g;ctx.fillRect(pointer.x-r,pointer.y-r,r*2,r*2);ctx.restore();
+        if(time-lastFireSpawn>.085){emitFire(pointer.x,pointer.y,3+family);lastFireSpawn=time}
+      }else if(particles.length&&Math.random()<.045){const p=particles[Math.floor(Math.random()*particles.length)];emitFire(p.x,p.y,1+family%3)}
+      ctx.save();ctx.globalCompositeOperation='lighter';
+      for(let i=fireSparks.length-1;i>=0;i--){const f=fireSparks[i];f.x+=f.vx;f.y+=f.vy;f.vx*=.985;f.vy-=.025*dpr;f.vy*=.994;f.life-=1;
+        if(f.life<=0){fireSparks.splice(i,1);continue}
+        const alpha=Math.max(0,f.life/f.max),rad=f.size*(.35+alpha*.8);const col=alpha>.68?'255,213,139':alpha>.35?'255,132,50':'226,54,18';
+        ctx.globalAlpha=alpha;ctx.fillStyle=`rgba(${col},${alpha})`;ctx.shadowColor=alpha>.6?'#ffd18b':'#ff6128';ctx.shadowBlur=(5+family+variant*.12)*dpr;
+        ctx.beginPath();ctx.ellipse(f.x,f.y,rad*.55,rad*1.55,-.25,0,TAU);ctx.fill();
+      }
+      ctx.restore();
+    }else if(fireSparks.length){fireSparks.length=0;}
+    // Secondary ornaments for premium cinematic modes.
+    if(mode==='glitter'||mode==='stars'||mode==='neon'){
+      for(let i=0;i<Math.min(32,particles.length);i+=3){const p=particles[(i*47)%particles.length];drawStar(p.x,p.y,rand(2,5)*dpr,.45+.45*Math.sin(time*2+i),'#ffe2b2')}
+    }
+    if(mode==='holo'){
+      ctx.save();ctx.globalCompositeOperation='screen';ctx.fillStyle='rgba(90,210,255,.06)';for(let y=0;y<height;y+=4*dpr)ctx.fillRect(0,y,width,.7*dpr);ctx.restore();
+    }
+    if(mode==='liquid'){
+      ctx.save();ctx.strokeStyle='rgba(255,193,133,.13)';ctx.lineWidth=.8*dpr;for(let k=0;k<4;k++){ctx.beginPath();const yy=height*(.24+k*.17)+Math.sin(time*1.4+k)*6*dpr;ctx.ellipse(width/2,yy,width*(.28+k*.05),7*dpr,0,0,TAU);ctx.stroke()}ctx.restore();
+    }
+    if(mode==='embers'||mode==='rain'||mode==='snow'||mode==='cosmic'){
+      for(const p of particles){if(p.y<0)p.y=height;if(p.y>height)p.y=0;if(p.x<0)p.x=width;if(p.x>width)p.x=0}
+    }
+    if(pointer.x!==null){ctx.save();ctx.beginPath();ctx.arc(pointer.x,pointer.y,4*dpr,0,TAU);ctx.fillStyle='rgba(255,206,157,.65)';ctx.shadowColor='#ff9c58';ctx.shadowBlur=13*dpr;ctx.fill();ctx.restore()}
+    if(!reduced)raf=requestAnimationFrame(frame);
+  }
+
+  function start(){if(reduced||raf||document.hidden)return;raf=requestAnimationFrame(frame)}
+  function setEffect(id,persist=true){
+    const effect=effects.find(e=>e[0]===id);if(!effect)return false;
+    activeEffectId=id;mode=effect[3]||effect[0];fireStyle=Number.isFinite(effect[5])?effect[5]:0;canvas.style.filter=effect[4]||'none';
+    wrap.classList.toggle('vyntra-fire-active',mode==='fire');
+    fireSparks.length=0;
+    buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.effect===id?'true':'false'));
+    const index=effects.findIndex(e=>e[0]===id)+1;
+    if(activeLabel)activeLabel.textContent=`EFEITO ATIVO · ${String(index).padStart(4,'0')} / ${effect[1].toUpperCase()}`;
+    if(persist){motionSettings={...readSettings(),selectedEffect:id};writeSettings(motionSettings)}
+    start();return true;
+  }
+  function randomizeEffect(){
+    let pool=effects;
+    let picked=pool[Math.floor(Math.random()*pool.length)];
+    if(pool.length>1&&picked[0]===activeEffectId)picked=pool[(pool.indexOf(picked)+1)%pool.length];
+    setEffect(picked[0],true);return {id:picked[0],name:picked[1],category:picked[2]};
+  }
+  window.VYNTRA_MOTION_CONTROL={
+    effects:effects.map((e,i)=>({id:e[0],name:e[1],category:e[2],number:i+1,premium:premiumIds.has(e[0])})),
+    getSettings:()=>({...readSettings(),selectedEffect:activeEffectId}),
+    apply:id=>window.__VYNTRA_ADMIN_UNLOCKED===true?setEffect(id,true):false,
+    setRandom:enabled=>{if(window.__VYNTRA_ADMIN_UNLOCKED!==true)return false;motionSettings={...readSettings(),randomEachVisit:!!enabled};writeSettings(motionSettings);if(enabled)return randomizeEffect();return {id:activeEffectId}},
+    randomize:()=>window.__VYNTRA_ADMIN_UNLOCKED===true?randomizeEffect():false,
+    reset:()=>{if(window.__VYNTRA_ADMIN_UNLOCKED!==true)return false;motionSettings={...readSettings(),randomEachVisit:false,selectedEffect:'repel'};writeSettings(motionSettings);return setEffect('repel',false)},
+    refreshLogo:()=>{if(raf){cancelAnimationFrame(raf);raf=0;}build();return true;}
+  };
+  wrap.addEventListener('pointerdown',pointerAt,{passive:true});wrap.addEventListener('pointermove',pointerAt,{passive:true});wrap.addEventListener('pointerleave',clearPointer,{passive:true});wrap.addEventListener('pointerup',clearPointer,{passive:true});wrap.addEventListener('pointercancel',clearPointer,{passive:true});
+  if('ResizeObserver'in window){const observer=new ResizeObserver(()=>{if(raf)cancelAnimationFrame(raf);raf=0;build()});observer.observe(wrap)}else window.addEventListener('resize',()=>{if(raf)cancelAnimationFrame(raf);raf=0;build()},{passive:true});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=0;pointer.x=pointer.y=null}else start()});
+  const initialEffect=motionSettings.randomEachVisit?effects[Math.floor(Math.random()*effects.length)][0]:(effects.some(e=>e[0]===motionSettings.selectedEffect)?motionSettings.selectedEffect:'repel');
+  setEffect(initialEffect,false);
+  if(reduced){canvas.remove();wrap.classList.remove('vyntra-particles-on');return}
+  if(logo.complete&&logo.naturalWidth)build();else logo.addEventListener('load',build,{once:true});
+})();
+</script>
+
+
+<script id="vyntra-brand-asset-manager">
+(()=>{'use strict';
+const DB_NAME='vyntra_vyntra_brand_assets_v1',STORE='assets',FALLBACK='vyntra_brand_asset_fallback_v1';
+const hero=document.getElementById('heroLogo');
+const navLogos=()=>Array.from(document.querySelectorAll('.brand-logo,.sleeve img'));
+const bio=document.getElementById('bioLogo'),bioWord=document.getElementById('bioLogoWordmark');
+if(!hero)return;
+const defaults={main:hero.getAttribute('src')||hero.src,nav:navLogos()[0]?.getAttribute('src')||navLogos()[0]?.src||hero.src};
+let dbPromise=null,urls={};
+function openDB(){if(!('indexedDB'in window))return Promise.reject(new Error('IndexedDB indisponível'));if(dbPromise)return dbPromise;dbPromise=new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(STORE))db.createObjectStore(STORE)};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error('Falha ao abrir armazenamento'))});return dbPromise}
+async function getBlob(key){try{const db=await openDB();return await new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readonly'),q=tx.objectStore(STORE).get(key);q.onsuccess=()=>resolve(q.result||null);q.onerror=()=>reject(q.error)})}catch(_){try{const raw=JSON.parse(localStorage.getItem(FALLBACK)||'{}')[key];if(!raw)return null;const bytes=atob(raw.split(',')[1]),arr=new Uint8Array(bytes.length);for(let i=0;i<bytes.length;i++)arr[i]=bytes.charCodeAt(i);return new Blob([arr],{type:'image/png'})}catch(__){return null}}}
+async function putBlob(key,blob){try{const db=await openDB();await new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put(blob,key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||new Error('Armazenamento cancelado'))});return 'indexedDB'}catch(err){if(blob.size>3*1024*1024)throw new Error('Este navegador bloqueou o armazenamento ampliado. Reduza o PNG para até 3 MB e tente novamente.');const dataUrl=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(blob)});let all={};try{all=JSON.parse(localStorage.getItem(FALLBACK)||'{}')}catch(_){}all[key]=dataUrl;localStorage.setItem(FALLBACK,JSON.stringify(all));return 'localStorage'}}
+async function removeBlob(key){try{const db=await openDB();await new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).delete(key);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}catch(_){}try{const all=JSON.parse(localStorage.getItem(FALLBACK)||'{}');delete all[key];localStorage.setItem(FALLBACK,JSON.stringify(all))}catch(_){} }
+function revoke(key){if(urls[key]){URL.revokeObjectURL(urls[key]);delete urls[key]}}
+function setMain(src,navSrc=src){hero.onload=()=>window.VYNTRA_MOTION_CONTROL?.refreshLogo?.();hero.src=src;navLogos().forEach(img=>img.src=navSrc||src);if(hero.complete&&hero.naturalWidth)window.VYNTRA_MOTION_CONTROL?.refreshLogo?.();refreshPreviews()}
+function setBio(src){if(!bio||!bioWord)return;if(src){bio.src=src;bio.hidden=false;bioWord.hidden=true}else{bio.removeAttribute('src');bio.hidden=true;bioWord.hidden=false}refreshPreviews()}
+function refreshPreviews(){const mainPreview=document.getElementById('vuMainLogoPreview'),mainFallback=document.getElementById('vuMainLogoFallback');if(mainPreview){mainPreview.src=hero.src;mainPreview.hidden=false;if(mainFallback)mainFallback.hidden=true}const bioPreview=document.getElementById('vuBioLogoPreview'),bioFallback=document.getElementById('vuBioLogoFallback');if(bioPreview&&bio&&!bio.hidden){bioPreview.src=bio.src;bioPreview.hidden=false;if(bioFallback)bioFallback.hidden=true}else if(bioPreview){bioPreview.hidden=true;if(bioFallback)bioFallback.hidden=false}}
+async function applyStored(key){const blob=await getBlob(key);if(!blob)return false;revoke(key);urls[key]=URL.createObjectURL(blob);if(key==='main')setMain(urls[key]);else setBio(urls[key]);return true}
+async function restore(key){revoke(key);await removeBlob(key);if(key==='main')setMain(defaults.main,defaults.nav);else setBio(null);setStatus(key,key==='main'?'Logo principal original restaurada.':'Logo da BIO removida; texto original restaurado.');return true}
+function setStatus(key,msg){const el=document.getElementById(key==='main'?'vuMainLogoStatus':'vuBioLogoStatus');if(el)el.textContent=msg;const status=document.getElementById('vuStatus');if(status)status.textContent=msg}
+async function hasAlpha(file){try{const bitmap=await createImageBitmap(file);const canvas=document.createElement('canvas');canvas.width=Math.min(160,bitmap.width);canvas.height=Math.max(1,Math.round(bitmap.height*canvas.width/bitmap.width));const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close?.();const d=ctx.getImageData(0,0,canvas.width,canvas.height).data;let transparent=0;for(let i=3;i<d.length;i+=4)if(d[i]<245)transparent++;return transparent>0}catch(_){return false}}
+async function handleUpload(input){const key=input.dataset.logoUpload,file=input.files?.[0];if(!file)return;if(file.type!=='image/png'&&!file.name.toLowerCase().endsWith('.png')){setStatus(key,'Formato inválido. Envie um arquivo PNG.');input.value='';return}if(file.size>8*1024*1024){setStatus(key,'Arquivo acima de 8 MB. Exporte uma versão otimizada e tente novamente.');input.value='';return}if(!file.size){setStatus(key,'O arquivo está vazio.');input.value='';return}try{const alpha=await hasAlpha(file);const storage=await putBlob(key,file);revoke(key);urls[key]=URL.createObjectURL(file);if(key==='main')setMain(urls[key]);else setBio(urls[key]);setStatus(key,alpha?'PNG aplicado e salvo neste navegador.':'PNG aplicado. Atenção: o arquivo não parece conter transparência real; um PNG transparente terá melhor resultado.');}catch(err){setStatus(key,'Não foi possível salvar o arquivo: '+(err?.message||'erro de armazenamento'));}finally{input.value=''}}
+async function blobToDataUrl(blob){return await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(blob)})}
+async function exportHTML(){
+  const mainBlob=await getBlob('main'),bioBlob=await getBlob('bio');
+  if(!mainBlob&&!bioBlob)throw new Error('Envie pelo menos uma logo antes de gerar o novo HTML.');
+  const mainData=mainBlob?await blobToDataUrl(mainBlob):null,bioData=bioBlob?await blobToDataUrl(bioBlob):null;
+  const clone=document.documentElement.cloneNode(true);
+  if(mainData){
+    const init=Array.from(clone.querySelectorAll('script')).find(node=>node.textContent.includes('const HERO_LOGO_SRC ='));
+    if(!init)throw new Error('Não foi possível localizar a imagem padrão da logo no HTML.');
+    const updated=init.textContent.replace(/const HERO_LOGO_SRC\s*=\s*["']data:image\/png;base64,[^"']+["'];/,'const HERO_LOGO_SRC = '+JSON.stringify(mainData)+';');
+    if(updated===init.textContent)throw new Error('Não foi possível substituir a logo incorporada ao HTML.');
+    init.textContent=updated;
+    clone.querySelector('#heroLogo')?.setAttribute('src',mainData);
+    clone.querySelectorAll('.brand-logo,.sleeve img').forEach(img=>img.setAttribute('src',mainData));
+  }
+  if(bioData){const image=clone.querySelector('#bioLogo'),word=clone.querySelector('#bioLogoWordmark');if(image){image.setAttribute('src',bioData);image.removeAttribute('hidden')}if(word)word.setAttribute('hidden','')}
+  const embeddedEffect=window.VYNTRA_MOTION_CONTROL?.getSettings?.()?.selectedEffect||'repel';
+  clone.querySelector('meta[name="vyntra-default-effect"]')?.setAttribute('content',embeddedEffect);
+  const wrap=clone.querySelector('.hero-logo-wrap');wrap?.classList.remove('vyntra-particles-on','vyntra-fire-active');
+  clone.querySelectorAll('.vyntra-particle-canvas,.vyntra-fx-launch-wrap,.vyntra-fx-panel').forEach(node=>node.remove());
+  const admin=clone.querySelector('#vyntraUltimate');admin?.classList.remove('open');
+  clone.querySelector('#vyntraAdminAuth')?.remove();
+  const content=clone.querySelector('#vuContent');if(content)content.innerHTML='';
+  const nav=clone.querySelector('#vuNav');nav?.querySelectorAll('button').forEach(button=>button.classList.toggle('active',button.dataset.page==='overview'));
+  const title=clone.querySelector('#vuTitle');if(title)title.textContent='Visão executiva';
+  const subtitle=clone.querySelector('#vuSubtitle');if(subtitle)subtitle.textContent='Sua carreira em um só lugar. Dados armazenados neste navegador.';
+  const html='<!DOCTYPE html>\n'+clone.outerHTML;
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='VYNTRA_PRESSKIT_PERSONALIZADO.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1800);
+  return true;
+}
+const api={refreshPreviews,restore,applyStored,exportHTML,hasLogo:async key=>!!(await getBlob(key))};window.VYNTRA_BRAND_ASSETS=api;
+const content=document.getElementById('vuContent');
+if(content){content.addEventListener('change',e=>{const f=e.target.closest('input[data-logo-upload]');if(f)handleUpload(f)});content.addEventListener('click',e=>{const b=e.target.closest('[data-logo-restore]');if(b){restore(b.dataset.logoRestore);return}const exp=e.target.closest('[data-logo-export]');if(exp){exp.disabled=true;exportHTML().then(()=>setStatus('main','Novo HTML personalizado baixado com as logos incorporadas.')).catch(err=>setStatus('main',err?.message||'Falha ao exportar HTML.')).finally(()=>{exp.disabled=false})}});const obs=new MutationObserver(()=>refreshPreviews());obs.observe(content,{childList:true,subtree:true});}
+(async()=>{const main=await applyStored('main');await applyStored('bio');if(!main)setMain(defaults.main,defaults.nav);refreshPreviews()})();
+})();
+</script>
+
 </body>
 </html>
